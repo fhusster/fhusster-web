@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Heavy Bag Privacy Policy | Fhusster</title>
-<meta name="description" content="Privacy policy for Heavy Bag, a kickboxing / Muay Thai rhythm game for iOS by Fhusster.">
+<meta name="description" content="How Heavy Bag for iOS handles data: no account, an anonymous player profile for the leaderboard and online matches, optional rewarded ads, and Meta's SDK to measure install ads, which only uses the advertising identifier if you allow tracking.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Fhusster">
 <meta property="og:title" content="Heavy Bag Privacy Policy">
-<meta property="og:description" content="Privacy policy for Heavy Bag, a kickboxing / Muay Thai rhythm game for iOS by Fhusster.">
+<meta property="og:description" content="How Heavy Bag for iOS handles data: no account, an anonymous player profile for the leaderboard and online matches, optional rewarded ads, and Meta's SDK to measure install ads, which only uses the advertising identifier if you allow tracking.">
 <meta property="og:image" content="https://fhusster.com/assets/img/emblem.png">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" type="image/png" href="../assets/img/favicon.png">
@@ -71,14 +71,14 @@
       <div class="wrap">
         <span class="kicker">Heavy Bag · Legal</span>
         <h1>Heavy Bag Privacy Policy</h1>
-        <p class="lede">For the Heavy Bag iOS app. Effective September 13, 2026.</p>
+        <p class="lede">For the Heavy Bag iOS app. Effective December 7, 2026.</p>
         <div class="rule-dia" aria-hidden="true"><span class="dia dia--sm dia--fill"></span></div>
       </div>
     </div>
 
     <section class="section">
       <div class="wrap prose">
-        <p>Heavy Bag is made by Fhusster, an independent studio in Ottawa, Canada. This policy explains what the app stores, what it sends to the game server, and what it never touches. The short version: there is no account to create, no email or password, no analytics, and no advertising trackers. The game keeps a small amount of data so your progress, your fighter, and your place on the leaderboard survive between sessions.</p>
+        <p>Heavy Bag is made by Fhusster, an independent studio in Ottawa, Canada. This policy explains what the app stores, what it sends to the game server, and what it never touches. The short version: there is no account to create, no email or password, and no analytics of how you play. The game includes Meta's (Facebook's) SDK for one job, telling me whether Meta ads bring in new players, and your phone's advertising identifier is only shared for that if you tap Allow on Apple's tracking prompt. The game keeps a small amount of data so your progress, your fighter, and your place on the leaderboard survive between sessions.</p>
 
         <h2>Your anonymous player identity</h2>
         <p>The first time Heavy Bag goes online it creates an anonymous player record for you on the game server (hosted by <a href="https://supabase.com/privacy" rel="noopener">Supabase</a>). This record has a random identifier and no personal details. The identifier is stored in your device's keychain and syncs through iCloud Keychain, so a reinstall or a new phone signed into the same Apple ID keeps the same fighter. I never ask for your name, email address, phone number, or location.</p>
@@ -109,10 +109,15 @@
         <h2>Ads</h2>
         <p>Heavy Bag offers optional rewarded video ads for tokens. Ads are served by Google AdMob. Before any personalised ad is shown, the app asks for your permission through Apple's App Tracking Transparency prompt and, where required, a consent form; if you decline, ads are non-personalised. AdMob may collect your device's advertising identifier, IP address, and coarse device information to serve and measure ads. See <a href="https://policies.google.com/technologies/ads" rel="noopener">how Google uses data from advertising</a>. You can reset or limit your advertising identifier in iOS Settings under Privacy &amp; Security.</p>
 
+        <h2>Meta install measurement</h2>
+        <p>Heavy Bag includes the Meta (Facebook) SDK so I can measure whether Meta ads lead to installs. It is set up to do only that. It tells Meta when the app is installed and when it is opened and closed (with the length of the session), together with device and app information: the phone model, iOS version, language, time zone, the app's version, an anonymous identifier that exists only for this app, and your answer to Apple's tracking prompt. Meta's servers also see your IP address, as any server does. Apple's own privacy-preserving install attribution (SKAdNetwork) is used as well.</p>
+        <p>Your phone's advertising identifier is only shared with Meta if you tap Allow on Apple's tracking prompt, which the game shows once, after you finish a career level. Tap Ask App Not to Track and it is never read. You can change your mind at any time in iPhone Settings &gt; Privacy &amp; Security &gt; Tracking.</p>
+        <p>Meta is not sent your purchases, your scores, your display name, what you do in the game, or which screens you visit; the SDK's automatic event logging is switched off. The game uses no Facebook login and shares nothing to Facebook. Meta's handling of the data it receives is described in <a href="https://www.facebook.com/privacy/policy" rel="noopener">Meta's privacy policy</a>.</p>
+
         <h2>What I do not do</h2>
         <ul>
-          <li>No analytics SDKs, no behavioural tracking, no fingerprinting.</li>
-          <li>No selling of data, and no sharing with anyone beyond the service providers named above (Apple, Supabase, and Google AdMob for ads).</li>
+          <li>No analytics of how you play, no behavioural profiling, no fingerprinting. The Meta SDK reports installs and app opens only, as described above.</li>
+          <li>No selling of data, and no sharing with anyone beyond the service providers named above (Apple, Supabase, Google AdMob for ads, and Meta for install measurement).</li>
           <li>No access to your contacts, photos, camera, microphone, or precise location.</li>
         </ul>
 
