@@ -1376,3 +1376,8 @@ html.tip-open{overflow:hidden}
 .lng-shots::-webkit-scrollbar-thumb:hover{background:var(--lng-mint)}
 .lng-links{margin-top:.5rem;color:var(--ink-dim)}
 .lng-links a{margin-right:1.2rem}
+/* Christmas 2026 section (remove after 6 January 2027) */
+.lng-xmas-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:2.5rem;align-items:center}
+.lng-xmas-media{padding:0;background:var(--lng);border:2px solid var(--lng-mint);border-radius:var(--radius);overflow:hidden}
+.lng-xmas-media .art{display:block;width:100%;height:auto;border-radius:0}
+@media (max-width:820px){.lng-xmas-grid{grid-template-columns:1fr;gap:1.5rem}}
