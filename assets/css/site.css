@@ -628,10 +628,15 @@ html.intro-pending{overflow:hidden}
 html.intro-pending #intro{
   position:fixed;inset:0;z-index:100;background:#fff;
   display:flex;align-items:center;justify-content:center;
-  --sw:min(88vw, 1100px);
+  /* Sized from the width, but never so big that a short, wide window cuts
+     the lockup off: it is about a fifth of the stage's width tall. */
+  --sw:min(88vw, 1100px, 260vh);
   --sh:calc(var(--sw) * 941/1672);
+  overflow:hidden;
 }
-html.intro-pending .site{transform:translateY(100vh)}
+/* The site waits below the screen on its own layer, so the slide that ends
+   the intro only has to move it, not paint it. */
+html.intro-pending .site{transform:translateY(100vh);will-change:transform}
 html.site-enter .site{transform:translateY(0);transition:transform .7s ease-out}
 
 .intro-stage{position:relative;width:var(--sw);height:var(--sh);user-select:none}
@@ -662,10 +667,12 @@ html.site-enter .site{transform:translateY(0);transition:transform .7s ease-out}
   position:absolute; display:block; height:auto; pointer-events:none;
   opacity:0;
   transform:translateX(calc(-0.030 * var(--sw)));
-  animation:extend 0.40s cubic-bezier(.25,.7,.2,1) var(--d) forwards;
   will-change:transform,opacity;
   z-index:1;
 }
+/* intro.js adds .play on the first frame of its clock, so the letters' delays
+   are counted from the same moment as everything else in the sequence. */
+#intro .intro-stage.play .letter{animation:extend 0.40s cubic-bezier(.25,.7,.2,1) var(--d) forwards}
 #intro .word{
   position:absolute; inset:0; z-index:1;
   transform-origin:50% 51.54%;

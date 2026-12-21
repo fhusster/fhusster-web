@@ -10,7 +10,9 @@
   var root = document.documentElement;
   if (!root.classList.contains("intro-pending")) return;
 
-  window.scrollTo(0, 0);   // the intro always hands over a site at the top
+  // the intro always hands over a site at the top (instant: the page's own
+  // smooth scrolling must not be seen running under the overlay)
+  window.scrollTo({ top: 0, left: 0, behavior: "instant" });
 
   /* Mark seen as soon as the intro is committed to, so it plays exactly once
      per session (sessionStorage: a new tab or browser start plays it again). */
@@ -19,22 +21,53 @@
   var script = document.createElement("script");
   script.src = "assets/js/intro-assets.js?v=20261028a";
   script.onload = function () { runIntro(); };
-  script.onerror = function () { finish(true); };
+  script.onerror = function () { if (skipped) return; skipped = true; clearTimeout(loadTimer); finish(true); };
   document.head.appendChild(script);
+
+  /* How long the page may stay white waiting for the intro's pictures. Past
+     this the intro is skipped and the site simply appears: a late, stuttering
+     intro is worse than none. */
+  var LOAD_LIMIT_MS = 4000;
+  // ...and never later than 8 s after the visit began, however slow the link.
+  if (window.performance && performance.now) LOAD_LIMIT_MS = Math.min(LOAD_LIMIT_MS, Math.max(500, 8000 - performance.now()));
+  var started = false;
+  var skipped = false;
+  var loadTimer = setTimeout(function () {
+    if (started) return;
+    skipped = true;
+    finish(true);
+  }, LOAD_LIMIT_MS);
+
+  /* Resolves once the picture can be painted without a decode pause, or has
+     failed for good (the intro then runs without it rather than hanging). */
+  function whenReady(img) {
+    function loaded() {
+      return new Promise(function (resolve) {
+        if (img.complete) { resolve(); return; }
+        img.addEventListener("load", resolve, { once: true });
+        img.addEventListener("error", resolve, { once: true });
+      });
+    }
+    if (!img.decode) return loaded();
+    return img.decode().catch(loaded);
+  }
 
   function runIntro() {
     var intro = document.getElementById("intro");
-    if (!intro || typeof FRAMES === "undefined") { finish(true); return; }
+    if (skipped) return;
+    if (!intro || typeof FRAMES === "undefined") { clearTimeout(loadTimer); finish(true); return; }
 
-    /* Build the stage (same structure as the original file). */
+    /* Build the stage (same structure as the original file). The emblem's
+       frame sequence is painted on a canvas from pictures decoded ahead of
+       time: swapping an <img>'s src every frame makes the browser decode on
+       the spot, and a frame that is not ready in time shows as a blank. */
     var stage = document.createElement("div");
     stage.className = "intro-stage";
 
     var emblem = document.createElement("div");
     emblem.className = "emblem";
-    var seq = document.createElement("img");
+    var seq = document.createElement("canvas");
     seq.className = "seq";
-    seq.alt = "";
     var finalimg = document.createElement("img");
     finalimg.className = "finalimg";
     finalimg.alt = "";
@@ -44,7 +77,7 @@
 
     var word = document.createElement("div");
     word.className = "word";
-    LETTERS.forEach(function (L) {
+    var letters = LETTERS.map(function (L) {
       var img = document.createElement("img");
       img.className = "letter";
       img.alt = "";
@@ -54,11 +87,11 @@
       img.style.setProperty("--d", L.d);
       img.src = L.src;
       word.appendChild(img);
+      return img;
     });
 
     stage.appendChild(emblem);
     stage.appendChild(word);
-    intro.appendChild(stage);
 
     /* ---- original timing constants, preserved ---- */
     var FORM_MS = 540;      // formation
@@ -70,38 +103,66 @@
     var GROW_END = 0.90;    // reaches full size ~4 frames before the end
     var easeInOut = function (x) { return x < 0.5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2; };
 
-    var imgs = FRAMES.map(function (s) { var i = new Image(); i.src = s; return i; });
+    var frames = FRAMES.map(function (s) { var i = new Image(); i.src = s; return i; });
 
-    var start = null;
-    seq.src = FRAMES[0];
-    emblem.style.transform = CENTER + " scale(0.3)";
-    function tick(t) {
-      if (start === null) start = t;
-      var el = t - start;
-      if (el < FORM_MS) {
-        var p = el / FORM_MS;
-        seq.src = FRAMES[Math.min(FRAMES.length - 1, Math.floor(p * FRAMES.length))];
-        var s = 0.3 + 0.7 * easeInOut(Math.min(1, p / GROW_END));
-        emblem.style.transform = CENTER + " scale(" + s.toFixed(4) + ")";
-      } else {
-        seq.src = FRAMES[FRAMES.length - 1];
-        emblem.style.transform = CENTER;      // full size during the hold
-        if (el >= DOCK_AT) {
-          emblem.style.transform = "";        // hand off to CSS for the slide
-          emblem.classList.add("docked");
-          return;
+    /* Nothing is shown, and no clock starts, until every picture the intro
+       uses is decoded: the 41 frames, the finished emblem and the 8 letters.
+       Then ONE clock (the animation-frame timestamp) runs the whole
+       sequence: formation, dock, letters, fade, hand-over. With separate
+       timers for each part, a busy page let them drift apart. */
+    Promise.all(frames.concat([finalimg], letters).map(whenReady)).then(function () {
+      if (skipped) return;
+      started = true;
+      clearTimeout(loadTimer);
+
+      var ctx = seq.getContext("2d");
+      seq.width = frames[0].naturalWidth || 440;
+      seq.height = frames[0].naturalHeight || 461;
+      var shown = -1;
+      function draw(i) {
+        if (i === shown || !ctx) return;
+        shown = i;
+        ctx.clearRect(0, 0, seq.width, seq.height);
+        if (frames[i].naturalWidth) ctx.drawImage(frames[i], 0, 0, seq.width, seq.height);
+      }
+      draw(0);
+      emblem.style.transform = CENTER + " scale(0.3)";
+      intro.appendChild(stage);
+
+      var start = null;
+      var docked = false;
+      var fading = false;
+      function tick(t) {
+        if (start === null) {
+          start = t;
+          stage.classList.add("play");        // starts the letters' own delays (CSS)
         }
+        var el = t - start;
+        if (el < FORM_MS) {
+          var p = el / FORM_MS;
+          draw(Math.min(frames.length - 1, Math.floor(p * frames.length)));
+          var s = 0.3 + 0.7 * easeInOut(Math.min(1, p / GROW_END));
+          emblem.style.transform = CENTER + " scale(" + s.toFixed(4) + ")";
+        } else if (!docked) {
+          draw(frames.length - 1);
+          emblem.style.transform = CENTER;      // full size during the hold
+          if (el >= DOCK_AT) {
+            emblem.style.transform = "";        // hand off to CSS for the slide
+            emblem.classList.add("docked");
+            docked = true;
+          }
+        }
+        /* Outro: stage fades into white, then the site slides up over it. */
+        if (el >= OUTRO_AT && !fading) {
+          fading = true;
+          stage.style.transition = "opacity " + OUTRO_MS + "ms ease-in-out";
+          stage.style.opacity = 0;
+        }
+        if (el >= OUTRO_AT + OUTRO_MS) { finish(false); return; }
+        requestAnimationFrame(tick);
       }
       requestAnimationFrame(tick);
-    }
-    requestAnimationFrame(tick);
-
-    /* Outro: stage fades into white, then the site slides up over it. */
-    setTimeout(function () {
-      stage.style.transition = "opacity " + OUTRO_MS + "ms ease-in-out";
-      stage.style.opacity = 0;
-    }, OUTRO_AT);
-    setTimeout(function () { finish(false); }, OUTRO_AT + OUTRO_MS);
+    });
   }
 
   /* The <head> gate parked a deep-link anchor so the page would not jump
