@@ -15,25 +15,15 @@
 <link rel="apple-touch-icon" href="../assets/img/emblem.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/style.css?v=20261117b">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css?v=20261221a">
 </head>
-<body class="studio-page">
+<body class="t-ms">
 
-<div class="rails" aria-hidden="true">
-  <div class="rail rail--l"><span class="rail-light"></span></div>
-  <div class="rail rail--r"><span class="rail-light"></span></div>
-</div>
 <div class="site">
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
-    <div class="header-clouds" aria-hidden="true">
-      <span class="header-cloud"><img data-src="../assets/img/clouds/cloud-1.png" alt="" decoding="async"></span>
-      <span class="header-cloud"><img data-src="../assets/img/clouds/cloud-2.png" alt="" decoding="async"></span>
-      <span class="header-cloud"><img data-src="../assets/img/clouds/cloud-3.png" alt="" decoding="async"></span>
-      <span class="header-cloud"><img data-src="../assets/img/clouds/cloud-4.png" alt="" decoding="async"></span>
-    </div>
     <div class="header-inner">
       <a class="logo" href="../index.html" aria-label="Fhusster home">
         <img class="logo-emblem" src="../assets/img/emblem.png" alt="">
@@ -46,120 +36,131 @@
         <img class="hletter" style="left:76.555%;top:48.353%;width:7.596%;--d:0.360s" data-src="../assets/img/letter-7.png" alt="">
         <img class="hletter" style="left:83.134%;top:48.353%;width:7.117%;--d:0.420s" data-src="../assets/img/letter-8.png" alt="">
       </a>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li class="nav-home"><a href="../index.html">Home</a></li>
+          <li><a href="../games.html">Games</a></li>
+          <li><a href="../apps.html" aria-current="page">Apps</a></li>
+          <li><a href="../news.html">News</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+        <a class="btn btn-primary nav-cta" href="../join.html">Join the beta</a>
+      </nav>
       <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
         <span class="nav-toggle-bar"></span>
         <span class="nav-toggle-bar"></span>
         <span class="nav-toggle-bar"></span>
       </button>
-      <nav id="site-nav" class="site-nav" aria-label="Main">
-        <ul>
-          <li><a href="../index.html">Home</a></li>
-          <li><a href="../join.html">Join Us</a></li>
-          <li><a href="../about.html">About Us</a></li>
-          <li><a href="../games.html">Games</a></li>
-          <li><a href="../apps.html" aria-current="page">Apps</a></li>
-          <li><a href="../news.html">News</a></li>
-          <li><a href="../contact.html">Contact</a></li>
-        </ul>
-      </nav>
     </div>
   </header>
 
   <main id="main">
 
-    <section class="dr-hero ms-hero">
+    <section class="product-hero">
       <div class="wrap">
-        <div class="dr-hero-grid">
+        <a class="crumb" href="../apps.html">All apps</a>
+        <div class="product-hero-grid">
           <div>
-            <span class="kicker">Out now on iOS</span>
+            <span class="eyebrow">Out now on iOS</span>
             <h1>Manifestation Station</h1>
-            <p class="ms-tagline">Say it. Type it. Hear it. Make it a habit.</p>
+            <p class="product-tagline">Say it. Type it. Hear it. Make it a habit.</p>
             <p class="lede">Manifestation Station turns affirmations into a verified daily routine. Pick a manifestation or write your own, choose how you want to practise, and the app checks every repetition until your routine is done. Your calendar and streak show how consistent you've been.</p>
-            <div class="dr-hero-actions">
-              <a class="btn btn-dr" href="https://apps.apple.com/ca/app/manifestation-station/id6820675005" target="_blank" rel="noopener noreferrer">Download on the App Store</a>
+            <div class="actions">
+              <a class="btn btn-primary btn-lg" href="https://apps.apple.com/ca/app/manifestation-station/id6820675005" target="_blank" rel="noopener noreferrer">Download on the App Store</a>
               <span class="badge badge-live">Out Now</span>
             </div>
           </div>
-          <div class="dr-hero-media">
-            <div class="brk"><span class="b"></span>
-              <picture>
-<source srcset="../assets/img/manifestation-station/hero.webp" type="image/webp">
-<img class="art" src="../assets/img/manifestation-station/hero.jpg" alt="Manifestation Station key art: a gold heart above a red magnet, with Believe it, Say it, See it" width="1280" height="588" decoding="async">
-</picture>
-            </div>
+          <div class="product-hero-media">
+            <picture>
+              <source srcset="../assets/img/manifestation-station/hero.webp" type="image/webp">
+              <img src="../assets/img/manifestation-station/hero.jpg" alt="Manifestation Station key art: a gold heart above a red magnet, with Believe it, Say it, See it" width="1280" height="588" decoding="async">
+              </picture>
           </div>
         </div>
-        <div class="rule-dia" aria-hidden="true"><span class="dia dia--sm dia--fill"></span></div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="ms-ways-heading">
+    <section class="section section--soft" aria-labelledby="ms-ways-heading">
       <div class="wrap">
-        <h2 id="ms-ways-heading"><span class="ribbon"><span class="ribbon-tail ribbon-tail--l"></span><span class="ribbon-tail ribbon-tail--r"></span><span class="ribbon-body">Three Ways to Practise</span></span></h2>
-        <div class="studio-principles">
-          <div><span class="studio-index">01 / Say it</span><h3>Speak it out loud.</h3><p>Say your manifestation and the app listens, on your iPhone. When the whole sentence is heard, the rep counts and the sentence lights up. Your voice is never recorded or uploaded.</p></div>
-          <div><span class="studio-index">02 / Type it</span><h3>Write it by hand.</h3><p>Type the full sentence, letter by letter. No autocorrect, no suggestions, no paste, no dictation. Every rep is really typed.</p></div>
-          <div><span class="studio-index">03 / Hear it</span><h3>Play it on a loop.</h3><p>Every ready-made manifestation comes with a natural voice. For your own, record it once in your voice. It plays on a loop, even with the screen locked, at up to twice the speed.</p></div>
+        <div class="section-head">
+          <h2 id="ms-ways-heading">Three Ways to Practise</h2>
+        </div>
+        <div class="trio">
+          <div><span class="trio-index" aria-hidden="true">01</span><span class="trio-label">Say it</span><h3>Speak it out loud.</h3><p>Say your manifestation and the app listens, on your iPhone. When the whole sentence is heard, the rep counts and the sentence lights up. Your voice is never recorded or uploaded.</p></div>
+          <div><span class="trio-index" aria-hidden="true">02</span><span class="trio-label">Type it</span><h3>Write it by hand.</h3><p>Type the full sentence, letter by letter. No autocorrect, no suggestions, no paste, no dictation. Every rep is really typed.</p></div>
+          <div><span class="trio-index" aria-hidden="true">03</span><span class="trio-label">Hear it</span><h3>Play it on a loop.</h3><p>Every ready-made manifestation comes with a natural voice. For your own, record it once in your voice. It plays on a loop, even with the screen locked, at up to twice the speed.</p></div>
         </div>
       </div>
     </section>
 
     <section class="section" aria-labelledby="ms-features-heading">
-      <div class="wrap prose">
-        <h2 id="ms-features-heading"><span class="ribbon"><span class="ribbon-tail ribbon-tail--l"></span><span class="ribbon-tail ribbon-tail--r"></span><span class="ribbon-body">Built Around Your Routine</span></span></h2>
-        <ul>
-          <li>Routines that stack the modes, for example hear it 3 times, say it 6 times, then type it 9 times</li>
-          <li>Schedule each routine for the mornings, nights or days that suit you, with a reminder when it's time</li>
-          <li>200 ready-made manifestations in eight categories, written natively in English and in French, or write your own</li>
-          <li>Manifestations delivered through the day as notifications, in your own voice if you like</li>
-          <li>A calendar and streaks that track your consistency, with grace days for the day life gets in the way</li>
-          <li>Ten frequencies, from 111 Hz to 963 Hz, to play during your routines, downloaded only when you choose one</li>
-          <li>Day, Night or Dynamic appearance, which follows sunrise and sunset</li>
-          <li>Fully in English and French, following your iPhone's language</li>
-          <li>Export your data any time, or delete it all in one tap</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section" aria-labelledby="ms-ai-heading">
-      <div class="wrap prose">
-        <h2 id="ms-ai-heading"><span class="ribbon"><span class="ribbon-tail ribbon-tail--l"></span><span class="ribbon-tail ribbon-tail--r"></span><span class="ribbon-body">Writing Help, Powered by Claude</span></span></h2>
-        <p>Not sure how to word it? Describe your goal in plain words and Claude, Anthropic's AI, suggests manifestations you can save or edit. Already wrote your own? Claude can help tighten it. AI features are optional, clearly labelled, and available in supported regions.</p>
-      </div>
-    </section>
-
-    <section class="section" aria-labelledby="ms-privacy-heading">
-      <div class="wrap prose">
-        <h2 id="ms-privacy-heading"><span class="ribbon"><span class="ribbon-tail ribbon-tail--l"></span><span class="ribbon-tail ribbon-tail--r"></span><span class="ribbon-body">Privacy</span></span></h2>
-        <p>No account, no analytics, no ads. Your manifestations, routines, streaks and voice recordings stay on your iPhone, and speech recognition runs on the device. Help me write only sends the text you type, only after you agree to it, and only when you tap the button. Fhusster does not store that text. Read the <a href="../privacy.html#manifestation-station">Manifestation Station privacy policy</a>.</p>
-      </div>
-    </section>
-
-    <section class="section" aria-labelledby="ms-pricing-heading">
-      <div class="wrap prose">
-        <h2 id="ms-pricing-heading"><span class="ribbon"><span class="ribbon-tail ribbon-tail--l"></span><span class="ribbon-tail ribbon-tail--r"></span><span class="ribbon-body">Pricing</span></span></h2>
-        <p>One-time purchase. No subscription, no ads, no in-app purchases.</p>
-        <p>Questions or problems? See <a href="support.html">Manifestation Station Support</a>.</p>
-          <p class="ms-note">Manifestation Station supports habit building and reflection. It is not medical advice.</p>
+      <div class="wrap split">
+        <h2 id="ms-features-heading">Built Around Your Routine</h2>
+        <div class="prose">
+          <ul>
+            <li>Routines that stack the modes, for example hear it 3 times, say it 6 times, then type it 9 times</li>
+            <li>Schedule each routine for the mornings, nights or days that suit you, with a reminder when it's time</li>
+            <li>200 ready-made manifestations in eight categories, written natively in English and in French, or write your own</li>
+            <li>Manifestations delivered through the day as notifications, in your own voice if you like</li>
+            <li>A calendar and streaks that track your consistency, with grace days for the day life gets in the way</li>
+            <li>Ten frequencies, from 111 Hz to 963 Hz, to play during your routines, downloaded only when you choose one</li>
+            <li>Day, Night or Dynamic appearance, which follows sunrise and sunset</li>
+            <li>Fully in English and French, following your iPhone's language</li>
+            <li>Export your data any time, or delete it all in one tap</li>
+          </ul>
+        </div>
       </div>
     </section>
 
     <section class="section" aria-labelledby="ms-shots-heading">
       <div class="wrap">
         <div class="section-head">
-          <h2 id="ms-shots-heading"><span class="ribbon"><span class="ribbon-tail ribbon-tail--l"></span><span class="ribbon-tail ribbon-tail--r"></span><span class="ribbon-body">Screenshots</span></span></h2>
+          <h2 id="ms-shots-heading">Screenshots</h2>
+          <div class="shots-nav" data-shots="ms-shots">
+            <button type="button" data-dir="-1" aria-label="Previous screenshots">←</button>
+            <button type="button" data-dir="1" aria-label="More screenshots">→</button>
+          </div>
         </div>
-        <div class="dr-shots ms-shots" tabindex="0" role="group" aria-label="Manifestation Station screenshots, scroll sideways for more">
-          <div class="dr-shot"><div class="brk"><span class="b"></span><img class="art" src="../assets/img/manifestation-station/shot-01-today.jpg" alt="The Today screen at night: your daily practice at a glance, with today's routines and manifestation" width="860" height="1868" loading="lazy" decoding="async"></div></div>
-          <div class="dr-shot"><div class="brk"><span class="b"></span><img class="art" src="../assets/img/manifestation-station/shot-02-library.jpg" alt="The library: 200 ready-made manifestations in eight categories" width="860" height="1868" loading="lazy" decoding="async"></div></div>
-          <div class="dr-shot"><div class="brk"><span class="b"></span><img class="art" src="../assets/img/manifestation-station/shot-03-new-manifestation.jpg" alt="Writing a new manifestation of your own: I radiate confidence and light." width="860" height="1868" loading="lazy" decoding="async"></div></div>
-          <div class="dr-shot"><div class="brk"><span class="b"></span><img class="art" src="../assets/img/manifestation-station/shot-04-help-suggestions.jpg" alt="Help me write: Claude suggests manifestations for a goal, in Day appearance" width="860" height="1868" loading="lazy" decoding="async"></div></div>
-          <div class="dr-shot"><div class="brk"><span class="b"></span><img class="art" src="../assets/img/manifestation-station/shot-05-settings.jpg" alt="Settings in Day appearance: Day, Night or Dynamic" width="860" height="1868" loading="lazy" decoding="async"></div></div>
-          <div class="dr-shot"><div class="brk"><span class="b"></span><img class="art" src="../assets/img/manifestation-station/shot-06-routine-editor.jpg" alt="The routine editor: hear it, say it and type it, with a schedule and a reminder" width="860" height="1868" loading="lazy" decoding="async"></div></div>
-          <div class="dr-shot"><div class="brk"><span class="b"></span><img class="art" src="../assets/img/manifestation-station/shot-07-player-say.jpg" alt="Say it: the app listens as you say your manifestation out loud" width="860" height="1868" loading="lazy" decoding="async"></div></div>
-          <div class="dr-shot"><div class="brk"><span class="b"></span><img class="art" src="../assets/img/manifestation-station/shot-08-player-type.jpg" alt="Type it: the sentence typed by hand, letter by letter, in Day appearance" width="860" height="1868" loading="lazy" decoding="async"></div></div>
-          <div class="dr-shot"><div class="brk"><span class="b"></span><img class="art" src="../assets/img/manifestation-station/shot-09-player-hear.jpg" alt="Hear it: a manifestation playing on a loop in a natural voice" width="860" height="1868" loading="lazy" decoding="async"></div></div>
-          <div class="dr-shot"><div class="brk"><span class="b"></span><img class="art" src="../assets/img/manifestation-station/shot-10-library-music.jpg" alt="Library, Frequencies: ten frequencies to play during your routines, one of them playing" width="860" height="1868" loading="lazy" decoding="async"></div></div>
+        <div class="shots shots--tall" id="ms-shots" tabindex="0" role="group" aria-label="Manifestation Station screenshots, scroll sideways for more">
+          <div class="shot"><img src="../assets/img/manifestation-station/shot-01-today.jpg" alt="The Today screen at night: your daily practice at a glance, with today's routines and manifestation" width="860" height="1868" loading="lazy" decoding="async"></div>
+          <div class="shot"><img src="../assets/img/manifestation-station/shot-02-library.jpg" alt="The library: 200 ready-made manifestations in eight categories" width="860" height="1868" loading="lazy" decoding="async"></div>
+          <div class="shot"><img src="../assets/img/manifestation-station/shot-03-new-manifestation.jpg" alt="Writing a new manifestation of your own: I radiate confidence and light." width="860" height="1868" loading="lazy" decoding="async"></div>
+          <div class="shot"><img src="../assets/img/manifestation-station/shot-04-help-suggestions.jpg" alt="Help me write: Claude suggests manifestations for a goal, in Day appearance" width="860" height="1868" loading="lazy" decoding="async"></div>
+          <div class="shot"><img src="../assets/img/manifestation-station/shot-05-settings.jpg" alt="Settings in Day appearance: Day, Night or Dynamic" width="860" height="1868" loading="lazy" decoding="async"></div>
+          <div class="shot"><img src="../assets/img/manifestation-station/shot-06-routine-editor.jpg" alt="The routine editor: hear it, say it and type it, with a schedule and a reminder" width="860" height="1868" loading="lazy" decoding="async"></div>
+          <div class="shot"><img src="../assets/img/manifestation-station/shot-07-player-say.jpg" alt="Say it: the app listens as you say your manifestation out loud" width="860" height="1868" loading="lazy" decoding="async"></div>
+          <div class="shot"><img src="../assets/img/manifestation-station/shot-08-player-type.jpg" alt="Type it: the sentence typed by hand, letter by letter, in Day appearance" width="860" height="1868" loading="lazy" decoding="async"></div>
+          <div class="shot"><img src="../assets/img/manifestation-station/shot-09-player-hear.jpg" alt="Hear it: a manifestation playing on a loop in a natural voice" width="860" height="1868" loading="lazy" decoding="async"></div>
+          <div class="shot"><img src="../assets/img/manifestation-station/shot-10-library-music.jpg" alt="Library, Frequencies: ten frequencies to play during your routines, one of them playing" width="860" height="1868" loading="lazy" decoding="async"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="ms-ai-heading">
+      <div class="wrap split">
+        <h2 id="ms-ai-heading">Writing Help, Powered by Claude</h2>
+        <div class="prose">
+          <p>Not sure how to word it? Describe your goal in plain words and Claude, Anthropic's AI, suggests manifestations you can save or edit. Already wrote your own? Claude can help tighten it. AI features are optional, clearly labelled, and available in supported regions.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section section--tight" aria-labelledby="ms-privacy-heading">
+      <div class="wrap split">
+        <h2 id="ms-privacy-heading">Privacy</h2>
+        <div class="prose">
+          <p>No account, no analytics, no ads. Your manifestations, routines, streaks and voice recordings stay on your iPhone, and speech recognition runs on the device. Help me write only sends the text you type, only after you agree to it, and only when you tap the button. Fhusster does not store that text. Read the <a href="../privacy.html#manifestation-station">Manifestation Station privacy policy</a>.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section section--tight" aria-labelledby="ms-pricing-heading">
+      <div class="wrap split">
+        <h2 id="ms-pricing-heading">Pricing</h2>
+        <div class="prose">
+          <p>One-time purchase. No subscription, no ads, no in-app purchases.</p>
+          <p>Questions or problems? See <a href="support.html">Manifestation Station Support</a>.</p>
+          <p><a class="btn btn-primary btn-lg" href="https://apps.apple.com/ca/app/manifestation-station/id6820675005" target="_blank" rel="noopener noreferrer">Download on the App Store</a></p>
+          <p class="note">Manifestation Station supports habit building and reflection. It is not medical advice.</p>
         </div>
       </div>
     </section>
@@ -167,34 +168,48 @@
   </main>
 
   <footer class="site-footer">
-    <div class="footer-inner">
+    <div class="wrap footer-grid">
       <div class="footer-brand">
-        <a href="../index.html" aria-label="Fhusster home"><img class="footer-emblem" src="../assets/img/emblem.png" alt="Fhusster emblem"></a>
-        <p class="footer-copy"><span>© 2026 Fhusster.</span><span>Independent game and app studio based in Ottawa, Canada.</span><span>Founded August 14, 2026.</span></p>
+        <a href="../index.html" aria-label="Fhusster home"><img class="footer-emblem" src="../assets/img/emblem.png" alt="Fhusster emblem" width="370" height="368" loading="lazy"></a>
+        <p>Independent game and app studio based in Ottawa, Canada.</p>
+        <a href="mailto:contact@fhusster.com">contact@fhusster.com</a>
       </div>
-      <button class="nav-toggle footer-toggle" aria-expanded="false" aria-controls="footer-nav" aria-label="Footer menu">
-        <span class="nav-toggle-bar"></span>
-        <span class="nav-toggle-bar"></span>
-        <span class="nav-toggle-bar"></span>
-      </button>
-      <nav id="footer-nav" class="footer-nav" aria-label="Footer">
+      <nav class="footer-col" aria-label="Games and apps">
+        <h2>Games &amp; apps</h2>
         <ul>
-          <li><a href="../index.html">Home</a></li>
-          <li><a href="../join.html">Join Us</a></li>
-          <li><a href="../about.html">About Us</a></li>
-          <li><a href="../games.html">Games</a></li>
-          <li><a href="../apps.html">Apps</a></li>
-          <li><a href="../news.html">News</a></li>
-          <li><a href="../contact.html">Contact</a></li>
-          <li><a href="../privacy.html">Privacy</a></li>
-          <li><a href="support.html">Manifestation Station Support</a></li>
+          <li><a href="../leave-no-gaps/index.html">Leave No Gaps</a></li>
+          <li><a href="../dad-reflex/index.html">Dad Reflex</a></li>
+          <li><a href="../heavy-bag/index.html">Heavy Bag</a></li>
+          <li><a href="../manifestation-station/index.html">Manifestation Station</a></li>
         </ul>
       </nav>
+      <nav class="footer-col" aria-label="Studio">
+        <h2>Studio</h2>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../games.html">Games</a></li>
+          <li><a href="../apps.html">Apps</a></li>
+          <li><a href="../about.html">About Us</a></li>
+          <li><a href="../news.html">News</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Get in touch">
+        <h2>Get in touch</h2>
+        <ul>
+          <li><a href="../join.html">Join Us</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+          <li><a href="../index.html#tip">Support the studio</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="wrap footer-base">
+      <span>© 2026 Fhusster.</span>
+      <span>Founded August 14, 2026.</span>
     </div>
   </footer>
 </div>
 
-<script src="../assets/js/site.js?v=20261117b" defer></script>
-<script src="../assets/js/ornaments.js?v=20261028a" defer></script>
+<script src="../assets/js/app.js?v=20261221a" defer></script>
 </body>
 </html>

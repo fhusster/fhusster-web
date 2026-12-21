@@ -15,25 +15,15 @@
 <link rel="apple-touch-icon" href="assets/img/emblem.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=20261117b">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css?v=20261221a">
 </head>
-<body class="studio-page">
+<body>
 
-<div class="rails" aria-hidden="true">
-  <div class="rail rail--l"><span class="rail-light"></span></div>
-  <div class="rail rail--r"><span class="rail-light"></span></div>
-</div>
 <div class="site">
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
-    <div class="header-clouds" aria-hidden="true">
-      <span class="header-cloud"><img data-src="assets/img/clouds/cloud-1.png" alt="" decoding="async"></span>
-      <span class="header-cloud"><img data-src="assets/img/clouds/cloud-2.png" alt="" decoding="async"></span>
-      <span class="header-cloud"><img data-src="assets/img/clouds/cloud-3.png" alt="" decoding="async"></span>
-      <span class="header-cloud"><img data-src="assets/img/clouds/cloud-4.png" alt="" decoding="async"></span>
-    </div>
     <div class="header-inner">
       <a class="logo" href="index.html" aria-label="Fhusster home">
         <img class="logo-emblem" src="assets/img/emblem.png" alt="">
@@ -46,22 +36,22 @@
         <img class="hletter" style="left:76.555%;top:48.353%;width:7.596%;--d:0.360s" data-src="assets/img/letter-7.png" alt="">
         <img class="hletter" style="left:83.134%;top:48.353%;width:7.117%;--d:0.420s" data-src="assets/img/letter-8.png" alt="">
       </a>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li class="nav-home"><a href="index.html">Home</a></li>
+          <li><a href="games.html">Games</a></li>
+          <li><a href="apps.html">Apps</a></li>
+          <li><a href="news.html" aria-current="page">News</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a class="btn btn-primary nav-cta" href="join.html">Join the beta</a>
+      </nav>
       <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
         <span class="nav-toggle-bar"></span>
         <span class="nav-toggle-bar"></span>
         <span class="nav-toggle-bar"></span>
       </button>
-      <nav id="site-nav" class="site-nav" aria-label="Main">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="join.html">Join Us</a></li>
-          <li><a href="about.html">About Us</a></li>
-          <li><a href="games.html">Games</a></li>
-          <li><a href="apps.html">Apps</a></li>
-          <li><a href="news.html" aria-current="page">News</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </nav>
     </div>
   </header>
 
@@ -69,58 +59,69 @@
 
     <div class="page-head">
       <div class="wrap">
-        <span class="kicker">Studio updates</span>
-        <h1><span>News</span></h1>
-        <div class="rule-dia" aria-hidden="true"><span class="dia dia--sm dia--fill"></span></div>
+        <span class="eyebrow">Studio updates</span>
+        <h1>News</h1>
       </div>
     </div>
 
     <section class="section">
-      <div class="wrap" style="max-width:46rem">
+      <div class="wrap posts">
 
-        <!-- To add a post: copy an <article class="card post"> block and edit
+        <!-- To add a post: copy an <article class="post"> block and edit
              the date, title, and body. Newest posts go on top. -->
 
-        <article class="card post">
+        <article class="post">
           <time datetime="2026-12-14">December 14, 2026</time>
-          <h2>Christmas came early in Leave No Gaps</h2>
-          <p>The Christmas update for <a href="leave-no-gaps/index.html">Leave No Gaps</a> is out. Every block you place is wrapped as a gift, snow falls behind your tower, and Santa flies across the screen on every combo, once up close and once far off in the sky.</p>
-          <p>And the daily challenges are free for everyone until January 6: a new one every day, the same for everyone. <a href="https://apps.apple.com/ca/app/leave-no-gaps/id6829562361" target="_blank" rel="noopener noreferrer">Get Leave No Gaps free on the App Store</a> and leave no gaps.</p>
+          <div>
+            <h2>Christmas came early in Leave No Gaps</h2>
+            <p>The Christmas update for <a href="leave-no-gaps/index.html">Leave No Gaps</a> is out. Every block you place is wrapped as a gift, snow falls behind your tower, and Santa flies across the screen on every combo, once up close and once far off in the sky.</p>
+            <p>And the daily challenges are free for everyone until January 6: a new one every day, the same for everyone. <a href="https://apps.apple.com/ca/app/leave-no-gaps/id6829562361" target="_blank" rel="noopener noreferrer">Get Leave No Gaps free on the App Store</a> and leave no gaps.</p>
+          </div>
         </article>
 
-        <article class="card post">
+        <article class="post">
           <time datetime="2026-12-12">December 12, 2026</time>
-          <h2>Leave No Gaps is out now on the App Store</h2>
-          <p>My second game is live. I've always wanted to make a blocks game with my own spin, and <a href="leave-no-gaps/index.html">Leave No Gaps</a> is it: instead of lining up blocks to clear them, you build a tower and leave no gaps, and only when it is finished do you get to watch the whole thing blow up at once. Pieces fall, you turn and flip them to fit, and the camera keeps climbing whether you're ready or not.</p>
-          <p>There are 100 levels, an Endless mode and a new daily challenge every day. It's free to play with ads between some levels, and one purchase turns them off for good. <a href="https://apps.apple.com/ca/app/leave-no-gaps/id6829562361" target="_blank" rel="noopener noreferrer">Download Leave No Gaps on the App Store</a>. A Christmas update is on its way, with gift-wrapped blocks, falling snow, Santa on every combo, and the daily challenges free for everyone until January 6. If something looks wrong, the <a href="leave-no-gaps/support.html">support page</a> is the place to tell me.</p>
+          <div>
+            <h2>Leave No Gaps is out now on the App Store</h2>
+            <p>My second game is live. I've always wanted to make a blocks game with my own spin, and <a href="leave-no-gaps/index.html">Leave No Gaps</a> is it: instead of lining up blocks to clear them, you build a tower and leave no gaps, and only when it is finished do you get to watch the whole thing blow up at once. Pieces fall, you turn and flip them to fit, and the camera keeps climbing whether you're ready or not.</p>
+            <p>There are 100 levels, an Endless mode and a new daily challenge every day. It's free to play with ads between some levels, and one purchase turns them off for good. <a href="https://apps.apple.com/ca/app/leave-no-gaps/id6829562361" target="_blank" rel="noopener noreferrer">Download Leave No Gaps on the App Store</a>. A Christmas update is on its way, with gift-wrapped blocks, falling snow, Santa on every combo, and the daily challenges free for everyone until January 6. If something looks wrong, the <a href="leave-no-gaps/support.html">support page</a> is the place to tell me.</p>
+          </div>
         </article>
 
-        <article class="card post">
+        <article class="post">
           <time datetime="2026-11-17">November 17, 2026</time>
-          <h2>Leave No Gaps enters beta</h2>
-          <p>A second game is in TestFlight. <a href="leave-no-gaps/index.html">Leave No Gaps</a> is a timing-based tower builder for iPhone: pieces fall toward a tower five columns wide, you turn them to fit, and a camera climbs the screen without ever waiting for you. Fill the tower to the line without a gap and the whole thing bursts at once. On the way up every clean fit pops, a streak lights bulbs up both sides, and an announcer cheers every fifth in a row, more impressed each time, all the way to a hundred.</p>
-          <p>There are 100 levels, an Endless run against a camera on a clock, and a daily challenge drawn from 97 twists on the rules. No account, no ads, nothing collected. If you want to help me tune it, <a href="join.html">request beta access</a>.</p>
+          <div>
+            <h2>Leave No Gaps enters beta</h2>
+            <p>A second game is in TestFlight. <a href="leave-no-gaps/index.html">Leave No Gaps</a> is a timing-based tower builder for iPhone: pieces fall toward a tower five columns wide, you turn them to fit, and a camera climbs the screen without ever waiting for you. Fill the tower to the line without a gap and the whole thing bursts at once. On the way up every clean fit pops, a streak lights bulbs up both sides, and an announcer cheers every fifth in a row, more impressed each time, all the way to a hundred.</p>
+            <p>There are 100 levels, an Endless run against a camera on a clock, and a daily challenge drawn from 97 twists on the rules. No account, no ads, nothing collected. If you want to help me tune it, <a href="join.html">request beta access</a>.</p>
+          </div>
         </article>
 
-        <article class="card post">
+        <article class="post">
           <time datetime="2026-11-17">November 17, 2026</time>
-          <h2>Manifestation Station is out now on the App Store</h2>
-          <p>Fhusster's first app is live. <a href="manifestation-station/index.html">Manifestation Station</a> turns affirmations into a daily routine you actually do: say them out loud, type them by hand, or hear them on a loop, and the app checks every repetition. It started as my wife's idea, and now we both use it every day.</p>
-          <p>200 ready-made manifestations with natural recorded voices, in English and in French, or write your own and record it in your voice. Claude can help you word one if you get stuck. One-time purchase, no subscription, no account. <a href="https://apps.apple.com/ca/app/manifestation-station/id6820675005" target="_blank" rel="noopener noreferrer">Download Manifestation Station on the App Store</a>, and if something looks wrong, the <a href="manifestation-station/support.html">support page</a> is the place to tell me.</p>
+          <div>
+            <h2>Manifestation Station is out now on the App Store</h2>
+            <p>Fhusster's first app is live. <a href="manifestation-station/index.html">Manifestation Station</a> turns affirmations into a daily routine you actually do: say them out loud, type them by hand, or hear them on a loop, and the app checks every repetition. It started as my wife's idea, and now we both use it every day.</p>
+            <p>200 ready-made manifestations with natural recorded voices, in English and in French, or write your own and record it in your voice. Claude can help you word one if you get stuck. One-time purchase, no subscription, no account. <a href="https://apps.apple.com/ca/app/manifestation-station/id6820675005" target="_blank" rel="noopener noreferrer">Download Manifestation Station on the App Store</a>, and if something looks wrong, the <a href="manifestation-station/support.html">support page</a> is the place to tell me.</p>
+          </div>
         </article>
 
-        <article class="card post">
+        <article class="post">
           <time datetime="2026-10-23">October 23, 2026</time>
-          <h2>Dad Reflex is out now on the App Store</h2>
-          <p>Fhusster's first release is live. <a href="dad-reflex/index.html">Dad Reflex</a>, the pillow-catching arcade game, is on the App Store for iPhone today: one hundred levels, an endless Survival run, ranked two-minute online duels, and 38 pillows to collect. One download, no account, no sign-up.</p>
-          <p><a href="https://apps.apple.com/ca/app/dad-reflex/id6806796169" target="_blank" rel="noopener noreferrer">Download Dad Reflex on the App Store</a>. The Survival and Online leaderboards and all 100 achievements run through Game Center if you want them, and the game plays in full if you don't. If something looks wrong, the <a href="dad-reflex/support.html">support page</a> is the place to tell me.</p>
+          <div>
+            <h2>Dad Reflex is out now on the App Store</h2>
+            <p>Fhusster's first release is live. <a href="dad-reflex/index.html">Dad Reflex</a>, the pillow-catching arcade game, is on the App Store for iPhone today: one hundred levels, an endless Survival run, ranked two-minute online duels, and 38 pillows to collect. One download, no account, no sign-up.</p>
+            <p><a href="https://apps.apple.com/ca/app/dad-reflex/id6806796169" target="_blank" rel="noopener noreferrer">Download Dad Reflex on the App Store</a>. The Survival and Online leaderboards and all 100 achievements run through Game Center if you want them, and the game plays in full if you don't. If something looks wrong, the <a href="dad-reflex/support.html">support page</a> is the place to tell me.</p>
+          </div>
         </article>
 
-        <article class="card post">
+        <article class="post">
           <time datetime="2026-08-18">August 18, 2026</time>
-          <h2>Fhusster is live: Heavy Bag enters beta</h2>
-          <p>Fhusster is officially open for business, and so is this site. My first title, <a href="heavy-bag/index.html">Heavy Bag</a>, a kickboxing / Muay Thai rhythm game for iOS in chunky retro pixel art, has entered closed beta on TestFlight.</p>
-          <p>I'm recruiting testers now. If you want to help me tune strike timing, difficulty curves, and everything in between, <a href="join.html">join the beta</a>.</p>
+          <div>
+            <h2>Fhusster is live: Heavy Bag enters beta</h2>
+            <p>Fhusster is officially open for business, and so is this site. My first title, <a href="heavy-bag/index.html">Heavy Bag</a>, a kickboxing / Muay Thai rhythm game for iOS in chunky retro pixel art, has entered closed beta on TestFlight.</p>
+            <p>I'm recruiting testers now. If you want to help me tune strike timing, difficulty curves, and everything in between, <a href="join.html">join the beta</a>.</p>
+          </div>
         </article>
 
         <p class="empty-state">More soon.</p>
@@ -131,32 +132,48 @@
   </main>
 
   <footer class="site-footer">
-    <div class="footer-inner">
+    <div class="wrap footer-grid">
       <div class="footer-brand">
-        <a href="index.html" aria-label="Fhusster home"><img class="footer-emblem" src="assets/img/emblem.png" alt="Fhusster emblem"></a>
-        <p class="footer-copy"><span>© 2026 Fhusster.</span><span>Independent game and app studio based in Ottawa, Canada.</span><span>Founded August 14, 2026.</span></p>
+        <a href="index.html" aria-label="Fhusster home"><img class="footer-emblem" src="assets/img/emblem.png" alt="Fhusster emblem" width="370" height="368" loading="lazy"></a>
+        <p>Independent game and app studio based in Ottawa, Canada.</p>
+        <a href="mailto:contact@fhusster.com">contact@fhusster.com</a>
       </div>
-      <button class="nav-toggle footer-toggle" aria-expanded="false" aria-controls="footer-nav" aria-label="Footer menu">
-        <span class="nav-toggle-bar"></span>
-        <span class="nav-toggle-bar"></span>
-        <span class="nav-toggle-bar"></span>
-      </button>
-      <nav id="footer-nav" class="footer-nav" aria-label="Footer">
+      <nav class="footer-col" aria-label="Games and apps">
+        <h2>Games &amp; apps</h2>
+        <ul>
+          <li><a href="leave-no-gaps/index.html">Leave No Gaps</a></li>
+          <li><a href="dad-reflex/index.html">Dad Reflex</a></li>
+          <li><a href="heavy-bag/index.html">Heavy Bag</a></li>
+          <li><a href="manifestation-station/index.html">Manifestation Station</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Studio">
+        <h2>Studio</h2>
         <ul>
           <li><a href="index.html">Home</a></li>
-          <li><a href="join.html">Join Us</a></li>
-          <li><a href="about.html">About Us</a></li>
           <li><a href="games.html">Games</a></li>
           <li><a href="apps.html">Apps</a></li>
+          <li><a href="about.html">About Us</a></li>
           <li><a href="news.html">News</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Get in touch">
+        <h2>Get in touch</h2>
+        <ul>
+          <li><a href="join.html">Join Us</a></li>
           <li><a href="contact.html">Contact</a></li>
+          <li><a href="index.html#tip">Support the studio</a></li>
           <li><a href="privacy.html">Privacy</a></li>
         </ul>
       </nav>
     </div>
+    <div class="wrap footer-base">
+      <span>© 2026 Fhusster.</span>
+      <span>Founded August 14, 2026.</span>
+    </div>
   </footer>
 </div>
 
-<script src="assets/js/site.js?v=20261117b" defer></script>
+<script src="assets/js/app.js?v=20261221a" defer></script>
 </body>
 </html>

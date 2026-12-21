@@ -16,25 +16,15 @@
 <link rel="apple-touch-icon" href="../assets/img/emblem.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/style.css?v=20261117b">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css?v=20261221a">
 </head>
-<body>
+<body class="t-dr">
 
-<div class="rails" aria-hidden="true">
-  <div class="rail rail--l"><span class="rail-light"></span></div>
-  <div class="rail rail--r"><span class="rail-light"></span></div>
-</div>
 <div class="site">
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
-    <div class="header-clouds" aria-hidden="true">
-      <span class="header-cloud"><img data-src="../assets/img/clouds/cloud-1.png" alt="" decoding="async"></span>
-      <span class="header-cloud"><img data-src="../assets/img/clouds/cloud-2.png" alt="" decoding="async"></span>
-      <span class="header-cloud"><img data-src="../assets/img/clouds/cloud-3.png" alt="" decoding="async"></span>
-      <span class="header-cloud"><img data-src="../assets/img/clouds/cloud-4.png" alt="" decoding="async"></span>
-    </div>
     <div class="header-inner">
       <a class="logo" href="../index.html" aria-label="Fhusster home">
         <img class="logo-emblem" src="../assets/img/emblem.png" alt="">
@@ -47,91 +37,100 @@
         <img class="hletter" style="left:76.555%;top:48.353%;width:7.596%;--d:0.360s" data-src="../assets/img/letter-7.png" alt="">
         <img class="hletter" style="left:83.134%;top:48.353%;width:7.117%;--d:0.420s" data-src="../assets/img/letter-8.png" alt="">
       </a>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li class="nav-home"><a href="../index.html">Home</a></li>
+          <li><a href="../games.html" aria-current="page">Games</a></li>
+          <li><a href="../apps.html">Apps</a></li>
+          <li><a href="../news.html">News</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+        <a class="btn btn-primary nav-cta" href="../join.html">Join the beta</a>
+      </nav>
       <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
         <span class="nav-toggle-bar"></span>
         <span class="nav-toggle-bar"></span>
         <span class="nav-toggle-bar"></span>
       </button>
-      <nav id="site-nav" class="site-nav" aria-label="Main">
-        <ul>
-          <li><a href="../index.html">Home</a></li>
-          <li><a href="../join.html">Join Us</a></li>
-          <li><a href="../about.html">About Us</a></li>
-          <li><a href="../games.html" aria-current="page">Games</a></li>
-          <li><a href="../apps.html">Apps</a></li>
-          <li><a href="../news.html">News</a></li>
-          <li><a href="../contact.html">Contact</a></li>
-        </ul>
-      </nav>
     </div>
   </header>
 
   <main id="main">
 
-    <section class="dr-hero">
+    <section class="product-hero">
       <div class="wrap">
-        <div class="dr-hero-grid">
+        <a class="crumb" href="../games.html">All games</a>
+        <div class="product-hero-grid">
           <div>
-            <span class="kicker">Pillow-catching arcade game</span>
+            <span class="eyebrow">Pillow-catching arcade game</span>
             <h1>Dad Reflex</h1>
             <p class="lede">Babies are falling. You have a pillow. Get it under them before the floor does. Miss one and you are mopping the nursery while three more come down. Built for iPhone.</p>
-            <div class="dr-hero-actions" id="get">
-              <a class="btn btn-dr" data-link="app-store">Download on the App Store</a>
+            <div class="actions" id="get">
+              <a class="btn btn-primary btn-lg" data-link="app-store">Download on the App Store</a>
               <span class="badge badge-live">Out Now</span>
             </div>
           </div>
-          <div class="dr-hero-media">
-            <div class="brk"><span class="b"></span>
-              <video class="reel" id="dr-hero-reel" muted loop playsinline preload="none" data-sound
-                     poster="../assets/img/dad-reflex/loop-hero-v6-poster.jpg"
-                     width="1280" height="588"
-                     data-src-webm="../assets/video/dad-reflex/loop-hero-v6.webm"
-                     data-src-mp4="../assets/video/dad-reflex/loop-hero-v6.mp4"
-                     aria-label="Dad Reflex gameplay reel: a campaign level, Survival mode, the pillow shop, the level map and an online match"></video>
+          <div class="product-hero-media">
+            <div class="media" data-title="Dad Reflex">
+              <video id="dr-hero-reel" muted loop playsinline preload="none" data-sound
+                 poster="../assets/img/dad-reflex/loop-hero-v6-poster.jpg"
+                 width="1280" height="588"
+                 data-src-webm="../assets/video/dad-reflex/loop-hero-v6.webm"
+                 data-src-mp4="../assets/video/dad-reflex/loop-hero-v6.mp4"
+                 aria-label="Dad Reflex gameplay reel: a campaign level, Survival mode, the pillow shop, the level map and an online match"></video>
             </div>
           </div>
         </div>
-        <div class="rule-dia" aria-hidden="true"><span class="dia dia--sm dia--fill"></span></div>
       </div>
     </section>
 
     <section class="section" aria-labelledby="dr-about-heading">
-      <div class="wrap prose">
-        <h2 id="dr-about-heading"><span class="ribbon"><span class="ribbon-tail ribbon-tail--l"></span><span class="ribbon-tail ribbon-tail--r"></span><span class="ribbon-body">The Game</span></span></h2>
-        <p>Babies are falling. You have a pillow. That's the plan. Pull back, estimate how much power you need, and release at just the right moment. Pull too little and the pillow falls short. Pull too far and it flies past the baby. There's no aiming, just timing, instinct, and learning exactly how much pull you need. Get it right and congratulations, a baby is saved! Miss the save and the baby lands on the ground, but thankfully, their poop-filled diaper provides a little cushion. The baby bounces back up laughing, while you're left with a pile of poop to clean. Keep the floor clean, keep the babies getting swept to safety, and whatever you do, don't let the nursery fill up.</p>
-        <p>There are 100 levels, with the difficulty steadily increasing as you go. What starts as a simple "pull and release" quickly becomes a test of timing, power, and, apparently, your dad reflex. Earn coins as you play and spend them on new pillows, while other pillows can only be unlocked by completing achievements.</p>
-        <p>Think you've got what it takes to make the leaderboard? Survival Mode and Online Mode each have their own leaderboard, giving you two different ways to compete. Survival keeps the babies coming faster and faster until you finally can't keep up. Online puts you face-to-face with another dad in a 2-minute round, with the same babies, in the same order. One run tests how long you can survive. The other tests who can save more. Two modes. Two leaderboards. One question: how good are your dad reflexes?</p>
+      <div class="wrap split">
+        <h2 id="dr-about-heading">The Game</h2>
+        <div class="prose">
+          <p>Babies are falling. You have a pillow. That's the plan. Pull back, estimate how much power you need, and release at just the right moment. Pull too little and the pillow falls short. Pull too far and it flies past the baby. There's no aiming, just timing, instinct, and learning exactly how much pull you need. Get it right and congratulations, a baby is saved! Miss the save and the baby lands on the ground, but thankfully, their poop-filled diaper provides a little cushion. The baby bounces back up laughing, while you're left with a pile of poop to clean. Keep the floor clean, keep the babies getting swept to safety, and whatever you do, don't let the nursery fill up.</p>
+          <p>There are 100 levels, with the difficulty steadily increasing as you go. What starts as a simple "pull and release" quickly becomes a test of timing, power, and, apparently, your dad reflex. Earn coins as you play and spend them on new pillows, while other pillows can only be unlocked by completing achievements.</p>
+          <p>Think you've got what it takes to make the leaderboard? Survival Mode and Online Mode each have their own leaderboard, giving you two different ways to compete. Survival keeps the babies coming faster and faster until you finally can't keep up. Online puts you face-to-face with another dad in a 2-minute round, with the same babies, in the same order. One run tests how long you can survive. The other tests who can save more. Two modes. Two leaderboards. One question: how good are your dad reflexes?</p>
+        </div>
       </div>
     </section>
 
     <section class="section" aria-labelledby="dr-shots-heading">
       <div class="wrap">
         <div class="section-head">
-          <h2 id="dr-shots-heading"><span class="ribbon"><span class="ribbon-tail ribbon-tail--l"></span><span class="ribbon-tail ribbon-tail--r"></span><span class="ribbon-body">Screenshots</span></span></h2>
+          <h2 id="dr-shots-heading">Screenshots</h2>
+          <div class="shots-nav" data-shots="dr-shots">
+            <button type="button" data-dir="-1" aria-label="Previous screenshots">←</button>
+            <button type="button" data-dir="1" aria-label="More screenshots">→</button>
+          </div>
         </div>
-        <div class="dr-shots" tabindex="0" role="group" aria-label="Dad Reflex screenshots, scroll sideways for more">
-          <div class="dr-shot"><div class="brk"><span class="b"></span><img class="art" src="../assets/img/dad-reflex/store-1.jpg" alt="Dad Reflex gameplay: a baby caught on the pillow in the space nursery, +1" width="1300" height="598" loading="lazy" decoding="async"></div></div>
-          <div class="dr-shot"><div class="brk"><span class="b"></span><img class="art" src="../assets/img/dad-reflex/store-2.jpg" alt="Dad Reflex gameplay: a baby on its way down in the kitchen, the pillow waiting below" width="1300" height="598" loading="lazy" decoding="async"></div></div>
-          <div class="dr-shot"><div class="brk"><span class="b"></span><img class="art" src="../assets/img/dad-reflex/store-3.jpg" alt="Dad Reflex gameplay: the snow baby sliding past a splat on the floor" width="1300" height="598" loading="lazy" decoding="async"></div></div>
-          <div class="dr-shot"><div class="brk"><span class="b"></span><img class="art" src="../assets/img/dad-reflex/store-4.jpg" alt="The Dad Reflex level map: levels 81 to 90 on a diaper, level 88 ready to play" width="1300" height="598" loading="lazy" decoding="async"></div></div>
-          <div class="dr-shot"><div class="brk"><span class="b"></span><img class="art" src="../assets/img/dad-reflex/store-5.jpg" alt="The Dad Reflex store: Deluxe pillows, Maple Adventure owned, others 50,000 tokens away" width="1300" height="598" loading="lazy" decoding="async"></div></div>
-          <div class="dr-shot"><div class="brk"><span class="b"></span><img class="art" src="../assets/img/dad-reflex/store-6.jpg" alt="Dad Reflex gameplay: a baby sprung off the golden spring, +1" width="1300" height="598" loading="lazy" decoding="async"></div></div>
-          <div class="dr-shot"><div class="brk"><span class="b"></span><img class="art" src="../assets/img/dad-reflex/store-7.jpg" alt="Dad Reflex online: MATCH FOUND, you versus PLAYER3242, three rounds" width="1300" height="598" loading="lazy" decoding="async"></div></div>
-          <div class="dr-shot"><div class="brk"><span class="b"></span><img class="art" src="../assets/img/dad-reflex/store-8.jpg" alt="The Dad Reflex ONLINE menu: Quick Match, Invite a Friend, Room Code" width="1300" height="598" loading="lazy" decoding="async"></div></div>
-          <div class="dr-shot"><div class="brk"><span class="b"></span><img class="art" src="../assets/img/dad-reflex/store-9.jpg" alt="Dad Reflex: YOU WON with 28 misses, the level's title card" width="1300" height="598" loading="lazy" decoding="async"></div></div>
-          <div class="dr-shot"><div class="brk"><span class="b"></span><img class="art" src="../assets/img/dad-reflex/store-10.jpg" alt="Dad Reflex gameplay: an iced pillow, a ghost baby and a plunger all at once" width="1300" height="598" loading="lazy" decoding="async"></div></div>
+        <div class="shots" id="dr-shots" tabindex="0" role="group" aria-label="Dad Reflex screenshots, scroll sideways for more">
+          <div class="shot"><img src="../assets/img/dad-reflex/store-1.jpg" alt="Dad Reflex gameplay: a baby caught on the pillow in the space nursery, +1" width="1300" height="598" loading="lazy" decoding="async"></div>
+          <div class="shot"><img src="../assets/img/dad-reflex/store-2.jpg" alt="Dad Reflex gameplay: a baby on its way down in the kitchen, the pillow waiting below" width="1300" height="598" loading="lazy" decoding="async"></div>
+          <div class="shot"><img src="../assets/img/dad-reflex/store-3.jpg" alt="Dad Reflex gameplay: the snow baby sliding past a splat on the floor" width="1300" height="598" loading="lazy" decoding="async"></div>
+          <div class="shot"><img src="../assets/img/dad-reflex/store-4.jpg" alt="The Dad Reflex level map: levels 81 to 90 on a diaper, level 88 ready to play" width="1300" height="598" loading="lazy" decoding="async"></div>
+          <div class="shot"><img src="../assets/img/dad-reflex/store-5.jpg" alt="The Dad Reflex store: Deluxe pillows, Maple Adventure owned, others 50,000 tokens away" width="1300" height="598" loading="lazy" decoding="async"></div>
+          <div class="shot"><img src="../assets/img/dad-reflex/store-6.jpg" alt="Dad Reflex gameplay: a baby sprung off the golden spring, +1" width="1300" height="598" loading="lazy" decoding="async"></div>
+          <div class="shot"><img src="../assets/img/dad-reflex/store-7.jpg" alt="Dad Reflex online: MATCH FOUND, you versus PLAYER3242, three rounds" width="1300" height="598" loading="lazy" decoding="async"></div>
+          <div class="shot"><img src="../assets/img/dad-reflex/store-8.jpg" alt="The Dad Reflex ONLINE menu: Quick Match, Invite a Friend, Room Code" width="1300" height="598" loading="lazy" decoding="async"></div>
+          <div class="shot"><img src="../assets/img/dad-reflex/store-9.jpg" alt="Dad Reflex: YOU WON with 28 misses, the level's title card" width="1300" height="598" loading="lazy" decoding="async"></div>
+          <div class="shot"><img src="../assets/img/dad-reflex/store-10.jpg" alt="Dad Reflex gameplay: an iced pillow, a ghost baby and a plunger all at once" width="1300" height="598" loading="lazy" decoding="async"></div>
         </div>
       </div>
     </section>
 
     <section class="section" aria-labelledby="dr-get-heading">
-      <div class="wrap prose">
-        <h2 id="dr-get-heading"><span class="ribbon"><span class="ribbon-tail ribbon-tail--l"></span><span class="ribbon-tail ribbon-tail--r"></span><span class="ribbon-body">Get It</span></span></h2>
-        <p>Dad Reflex is out now on the App Store for iPhone. One download, no account, no sign-up. Game Center handles the leaderboard and the achievements if you want them, and the game plays perfectly well if you don't.</p>
-        <p style="margin-top:1.4rem">
-          <a class="btn btn-dr" data-link="app-store">Download on the App Store</a>
-        </p>
-        <p class="dr-links">
+      <div class="wrap">
+        <div class="band">
+          <div>
+            <span class="eyebrow">On the App Store for iPhone</span>
+            <h2 id="dr-get-heading">Get It</h2>
+            <p>Dad Reflex is out now on the App Store for iPhone. One download, no account, no sign-up. Game Center handles the leaderboard and the achievements if you want them, and the game plays perfectly well if you don't.</p>
+          </div>
+          <a class="btn btn-primary btn-lg" data-link="app-store">Download on the App Store</a>
+        </div>
+        <p class="prose-links" style="margin-top:1.5rem">
           <a href="privacy.html">Dad Reflex Privacy Policy</a>
           <a href="support.html">Dad Reflex Support</a>
         </p>
@@ -141,36 +140,49 @@
   </main>
 
   <footer class="site-footer">
-    <div class="footer-inner">
+    <div class="wrap footer-grid">
       <div class="footer-brand">
-        <a href="../index.html" aria-label="Fhusster home"><img class="footer-emblem" src="../assets/img/emblem.png" alt="Fhusster emblem"></a>
-        <p class="footer-copy"><span>© 2026 Fhusster.</span><span>Independent game and app studio based in Ottawa, Canada.</span><span>Founded August 14, 2026.</span></p>
+        <a href="../index.html" aria-label="Fhusster home"><img class="footer-emblem" src="../assets/img/emblem.png" alt="Fhusster emblem" width="370" height="368" loading="lazy"></a>
+        <p>Independent game and app studio based in Ottawa, Canada.</p>
+        <a href="mailto:contact@fhusster.com">contact@fhusster.com</a>
       </div>
-      <button class="nav-toggle footer-toggle" aria-expanded="false" aria-controls="footer-nav" aria-label="Footer menu">
-        <span class="nav-toggle-bar"></span>
-        <span class="nav-toggle-bar"></span>
-        <span class="nav-toggle-bar"></span>
-      </button>
-      <nav id="footer-nav" class="footer-nav" aria-label="Footer">
+      <nav class="footer-col" aria-label="Games and apps">
+        <h2>Games &amp; apps</h2>
         <ul>
-          <li><a href="../index.html">Home</a></li>
-          <li><a href="../join.html">Join Us</a></li>
-          <li><a href="../about.html">About Us</a></li>
-          <li><a href="../games.html">Games</a></li>
-          <li><a href="../apps.html">Apps</a></li>
-          <li><a href="../news.html">News</a></li>
-          <li><a href="../contact.html">Contact</a></li>
-          <li><a href="../privacy.html">Privacy</a></li>
-          <li><a href="privacy.html">Dad Reflex Privacy</a></li>
-          <li><a href="support.html">Dad Reflex Support</a></li>
+          <li><a href="../leave-no-gaps/index.html">Leave No Gaps</a></li>
+          <li><a href="../dad-reflex/index.html">Dad Reflex</a></li>
+          <li><a href="../heavy-bag/index.html">Heavy Bag</a></li>
+          <li><a href="../manifestation-station/index.html">Manifestation Station</a></li>
         </ul>
       </nav>
+      <nav class="footer-col" aria-label="Studio">
+        <h2>Studio</h2>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../games.html">Games</a></li>
+          <li><a href="../apps.html">Apps</a></li>
+          <li><a href="../about.html">About Us</a></li>
+          <li><a href="../news.html">News</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Get in touch">
+        <h2>Get in touch</h2>
+        <ul>
+          <li><a href="../join.html">Join Us</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+          <li><a href="../index.html#tip">Support the studio</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="wrap footer-base">
+      <span>© 2026 Fhusster.</span>
+      <span>Founded August 14, 2026.</span>
     </div>
   </footer>
 </div>
 
-<script src="../assets/js/site.js?v=20261117b" defer></script>
-<script src="../assets/js/ornaments.js?v=20261028a" defer></script>
+<script src="../assets/js/app.js?v=20261221a" defer></script>
 <script src="../assets/js/links.js?v=20261023a" defer></script>
 </body>
 </html>

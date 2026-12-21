@@ -17,25 +17,15 @@
 <link rel="apple-touch-icon" href="../assets/img/emblem.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/style.css?v=20261214a">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css?v=20261221a">
 </head>
-<body>
+<body class="t-lng">
 
-<div class="rails" aria-hidden="true">
-  <div class="rail rail--l"><span class="rail-light"></span></div>
-  <div class="rail rail--r"><span class="rail-light"></span></div>
-</div>
 <div class="site">
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
-    <div class="header-clouds" aria-hidden="true">
-      <span class="header-cloud"><img data-src="../assets/img/clouds/cloud-1.png" alt="" decoding="async"></span>
-      <span class="header-cloud"><img data-src="../assets/img/clouds/cloud-2.png" alt="" decoding="async"></span>
-      <span class="header-cloud"><img data-src="../assets/img/clouds/cloud-3.png" alt="" decoding="async"></span>
-      <span class="header-cloud"><img data-src="../assets/img/clouds/cloud-4.png" alt="" decoding="async"></span>
-    </div>
     <div class="header-inner">
       <a class="logo" href="../index.html" aria-label="Fhusster home">
         <img class="logo-emblem" src="../assets/img/emblem.png" alt="">
@@ -48,97 +38,100 @@
         <img class="hletter" style="left:76.555%;top:48.353%;width:7.596%;--d:0.360s" data-src="../assets/img/letter-7.png" alt="">
         <img class="hletter" style="left:83.134%;top:48.353%;width:7.117%;--d:0.420s" data-src="../assets/img/letter-8.png" alt="">
       </a>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li class="nav-home"><a href="../index.html">Home</a></li>
+          <li><a href="../games.html" aria-current="page">Games</a></li>
+          <li><a href="../apps.html">Apps</a></li>
+          <li><a href="../news.html">News</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+        <a class="btn btn-primary nav-cta" href="../join.html">Join the beta</a>
+      </nav>
       <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
         <span class="nav-toggle-bar"></span>
         <span class="nav-toggle-bar"></span>
         <span class="nav-toggle-bar"></span>
       </button>
-      <nav id="site-nav" class="site-nav" aria-label="Main">
-        <ul>
-          <li><a href="../index.html">Home</a></li>
-          <li><a href="../join.html">Join Us</a></li>
-          <li><a href="../about.html">About Us</a></li>
-          <li><a href="../games.html" aria-current="page">Games</a></li>
-          <li><a href="../apps.html">Apps</a></li>
-          <li><a href="../news.html">News</a></li>
-          <li><a href="../contact.html">Contact</a></li>
-        </ul>
-      </nav>
     </div>
   </header>
 
   <main id="main">
 
-    <section class="lng-hero">
+    <section class="product-hero">
       <div class="wrap">
-        <div class="lng-hero-grid">
+        <a class="crumb" href="../games.html">All games</a>
+        <div class="product-hero-grid">
           <div>
-            <span class="kicker">Timing-based tower builder</span>
+            <span class="eyebrow">Timing-based tower builder</span>
             <h1>Leave No Gaps</h1>
             <p class="lede">Pieces fall, you turn them to fit, and the camera never waits. Fill the tower to the line without a single gap and the whole thing blows at once. Every piece on the way up is its own small reward. Built for iPhone.</p>
-            <div class="lng-hero-actions">
-              <a class="btn btn-primary" href="https://apps.apple.com/ca/app/leave-no-gaps/id6829562361" target="_blank" rel="noopener noreferrer">Download on the App Store</a>
+            <div class="actions">
+              <a class="btn btn-primary btn-lg" href="https://apps.apple.com/ca/app/leave-no-gaps/id6829562361" target="_blank" rel="noopener noreferrer">Download on the App Store</a>
               <span class="badge badge-live">Out Now</span>
             </div>
           </div>
-          <div class="lng-hero-media">
-            <div class="brk brk--lng"><span class="b"></span>
-              <!-- Reel: muted, looped, lazy-loaded by site.js when it scrolls
-                   into view; the poster shows until then and under
-                   prefers-reduced-motion. Made by Pipeline/reel in the game repo. -->
-              <video class="art lng-video" muted playsinline loop preload="none" data-sound
-                     poster="../assets/img/leave-no-gaps/hero.jpg"
-                     data-src-mp4="../assets/video/leave-no-gaps-reel.mp4"
-                     data-src-webm="../assets/video/leave-no-gaps-reel.webm"
-                     width="1600" height="735"
-                     aria-label="Leave No Gaps gameplay reel: three phones playing a level, an endless run and a daily challenge, up to the moment the finished tower bursts"></video>
+          <div class="product-hero-media">
+            <!-- Reel: muted, looped, fetched by app.js only when it is wanted; the
+                 poster shows until then and under prefers-reduced-motion. Made by
+                 Pipeline/reel in the game repo. -->
+            <div class="media" data-title="Leave No Gaps">
+              <video muted playsinline loop preload="none" data-sound
+                 poster="../assets/img/leave-no-gaps/hero.jpg"
+                 data-src-mp4="../assets/video/leave-no-gaps-reel.mp4"
+                 data-src-webm="../assets/video/leave-no-gaps-reel.webm"
+                 width="1600" height="735"
+                 aria-label="Leave No Gaps gameplay reel: three phones playing a level, an endless run and a daily challenge, up to the moment the finished tower bursts"></video>
             </div>
           </div>
         </div>
-        <div class="rule-dia" aria-hidden="true"><span class="dia dia--sm dia--fill"></span></div>
       </div>
     </section>
 
-    <section class="section lng-xmas" aria-labelledby="lng-xmas-heading">
+    <section class="section section--tight lng-xmas" aria-labelledby="lng-xmas-heading">
       <!-- Christmas 2026 (to 6 January 2027): take this section out, and put the
            regular screenshots (shot-01 to shot-10) back, after the event. -->
       <div class="wrap">
-        <div class="lng-xmas-grid">
+        <div class="xmas">
           <div class="prose">
-            <h2 id="lng-xmas-heading"><span class="ribbon ribbon--lng"><span class="ribbon-tail ribbon-tail--l"></span><span class="ribbon-tail ribbon-tail--r"></span><span class="ribbon-body">Christmas Came Early</span></span></h2>
+            <span class="eyebrow">Until January 6</span>
+            <h2 id="lng-xmas-heading">Christmas Came Early</h2>
             <p>The Christmas update is out. Every block you place gets wrapped as a gift, ribbon and bow included, so the tower you build is a stack of presents. Snow falls behind it, and every combo brings Santa and his reindeer across the screen: once up close over the top of your tower, then again far off in the sky.</p>
             <p>The best part: the daily challenges are free for everyone until January 6. A new one every day, the same for everyone, from minefields to mirror mania. The Christmas look stays until then too.</p>
-            <p style="margin-top:1.4rem"><a class="btn btn-primary" href="https://apps.apple.com/ca/app/leave-no-gaps/id6829562361" target="_blank" rel="noopener noreferrer">Play it free on the App Store</a></p>
+            <p><a class="btn btn-primary" href="https://apps.apple.com/ca/app/leave-no-gaps/id6829562361" target="_blank" rel="noopener noreferrer">Play it free on the App Store</a></p>
           </div>
-          <div class="lng-xmas-media brk brk--lng"><span class="b"></span><img class="art" src="../assets/img/leave-no-gaps/christmas.jpg" alt="Christmas at Leave No Gaps: Santa's sleigh flies past a tower of gift-wrapped blocks in the falling snow" width="1600" height="900" loading="lazy" decoding="async"></div>
+          <div class="xmas-media"><img src="../assets/img/leave-no-gaps/christmas.jpg" alt="Christmas at Leave No Gaps: Santa's sleigh flies past a tower of gift-wrapped blocks in the falling snow" width="1600" height="900" loading="lazy" decoding="async"></div>
         </div>
       </div>
     </section>
 
     <section class="section" aria-labelledby="lng-about-heading">
-      <div class="wrap prose">
-        <h2 id="lng-about-heading"><span class="ribbon ribbon--lng"><span class="ribbon-tail ribbon-tail--l"></span><span class="ribbon-tail ribbon-tail--r"></span><span class="ribbon-body">The Game</span></span></h2>
-        <p>A tower five columns wide, a piece falling toward it, and a camera climbing the screen on its own. The game chooses where each piece lands; you choose how it is turned. Swipe left or right to rotate, swipe up to flip it over, tap to mirror it, swipe down to hurry it along. A ghost under the piece tells you the truth before it lands: solid means it fits, a red cross means it would leave a gap. Land it right and the piece welds into the tower. Land it wrong and the top row under it bursts, the piece's cubes tumble into whatever is left, and the camera keeps climbing while you recover. Mistakes cost more each time, so a clean run is worth protecting.</p>
-        <p>The payoff is held back on purpose. You do not clear lines as you go. You build the whole tower, row by row, chasing a camera that never stops, until the core stands full to the finish line. Only then does it go: every cube in the tower bursts in one go, the lights along the sides switch off from the top down, and the level is yours. The longer the climb, the bigger the release, and a level won without a single miss sends the lights wild before the blast.</p>
-        <p>The climb itself is where most of the pleasure lives. Every correct placement lands with a pop, a squash and a pulse that runs up the core. Five in a row lights a row of bulbs up both sides of the tower, and each combo after that runs a light around every piece you have placed. An announcer calls out every fifth in a row and gets more impressed the longer you keep it going, all the way to a hundred. When things go wrong he is on your side too, with a word of consolation for a streak cut short and something encouraging when the misses start to pile up. Nothing waits for any of it. The camera keeps rising, the next piece is already on its way, and the tower keeps growing under your thumb.</p>
+      <div class="wrap split">
+        <h2 id="lng-about-heading">The Game</h2>
+        <div class="prose">
+          <p>A tower five columns wide, a piece falling toward it, and a camera climbing the screen on its own. The game chooses where each piece lands; you choose how it is turned. Swipe left or right to rotate, swipe up to flip it over, tap to mirror it, swipe down to hurry it along. A ghost under the piece tells you the truth before it lands: solid means it fits, a red cross means it would leave a gap. Land it right and the piece welds into the tower. Land it wrong and the top row under it bursts, the piece's cubes tumble into whatever is left, and the camera keeps climbing while you recover. Mistakes cost more each time, so a clean run is worth protecting.</p>
+          <p>The payoff is held back on purpose. You do not clear lines as you go. You build the whole tower, row by row, chasing a camera that never stops, until the core stands full to the finish line. Only then does it go: every cube in the tower bursts in one go, the lights along the sides switch off from the top down, and the level is yours. The longer the climb, the bigger the release, and a level won without a single miss sends the lights wild before the blast.</p>
+          <p>The climb itself is where most of the pleasure lives. Every correct placement lands with a pop, a squash and a pulse that runs up the core. Five in a row lights a row of bulbs up both sides of the tower, and each combo after that runs a light around every piece you have placed. An announcer calls out every fifth in a row and gets more impressed the longer you keep it going, all the way to a hundred. When things go wrong he is on your side too, with a word of consolation for a streak cut short and something encouraging when the misses start to pile up. Nothing waits for any of it. The camera keeps rising, the next piece is already on its way, and the tower keeps growing under your thumb.</p>
+        </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="lng-modes-heading">
+    <section class="section section--soft" aria-labelledby="lng-modes-heading">
       <div class="wrap">
         <div class="section-head">
-          <h2 id="lng-modes-heading"><span class="ribbon ribbon--lng"><span class="ribbon-tail ribbon-tail--l"></span><span class="ribbon-tail ribbon-tail--r"></span><span class="ribbon-body">Ways to Build</span></span></h2>
+          <h2 id="lng-modes-heading">Ways to Build</h2>
         </div>
-        <ul class="lng-modes" style="list-style:none">
-          <li class="card lng-mode">
+        <ul class="modes">
+          <li class="mode">
             <h3>100 Levels</h3>
             <p>Every level has its own starting foundation, its own colour and its own finish line. The early levels teach the turns. The mirror tap arrives at level 11, pieces that only fit one way of two arrive at level 40, and by level 100 almost every piece asks for a decision.</p>
           </li>
-          <li class="card lng-mode">
+          <li class="mode">
             <h3>Endless</h3>
             <p>No finish line. The camera speeds up on a clock, from level 7's pace to level 100's in seven minutes and on past it, while the tower fades from one colour to the next. Your height is your score, and your best run is kept.</p>
           </li>
-          <li class="card lng-mode">
+          <li class="mode">
             <h3>Daily Challenge</h3>
             <p>One challenge a day, the same for everyone, drawn from 97 twists on the rules: a core that narrows as it climbs, a hidden NEXT, a ghost that keeps its verdict to itself, pieces that carry a bomb, a run that ends on the first miss. Each one is rated easy, medium or hard before you start.</p>
           </li>
@@ -149,31 +142,38 @@
     <section class="section" aria-labelledby="lng-shots-heading">
       <div class="wrap">
         <div class="section-head">
-          <h2 id="lng-shots-heading"><span class="ribbon ribbon--lng"><span class="ribbon-tail ribbon-tail--l"></span><span class="ribbon-tail ribbon-tail--r"></span><span class="ribbon-body">Screenshots</span></span></h2>
+          <h2 id="lng-shots-heading">Screenshots</h2>
+          <div class="shots-nav" data-shots="lng-shots">
+            <button type="button" data-dir="-1" aria-label="Previous screenshots">←</button>
+            <button type="button" data-dir="1" aria-label="More screenshots">→</button>
+          </div>
         </div>
-        <div class="dr-shots ms-shots lng-shots" tabindex="0" role="group" aria-label="Leave No Gaps screenshots, scroll sideways for more">
-          <div class="dr-shot"><div class="brk brk--lng"><span class="b"></span><img class="art" src="../assets/img/leave-no-gaps/xmas-01-level-7.jpg" alt="Level 7: a cyan piece falls toward a green tower where every block is wrapped as a gift, snow falling behind it" width="860" height="1868" loading="lazy" decoding="async"></div></div>
-          <div class="dr-shot"><div class="brk brk--lng"><span class="b"></span><img class="art" src="../assets/img/leave-no-gaps/xmas-02-title.jpg" alt="The title screen at Christmas: Continue at level 36, Endless, and the day's challenge, Minefield, free for everyone until 6 January" width="860" height="1868" loading="lazy" decoding="async"></div></div>
-          <div class="dr-shot"><div class="brk brk--lng"><span class="b"></span><img class="art" src="../assets/img/leave-no-gaps/xmas-03-tower-blast.jpg" alt="Level 12 won: the gift-wrapped tower bursts into hundreds of cubes while the side lights glow" width="860" height="1868" loading="lazy" decoding="async"></div></div>
-          <div class="dr-shot"><div class="brk brk--lng"><span class="b"></span><img class="art" src="../assets/img/leave-no-gaps/xmas-04-santa-combo.jpg" alt="Level 20: Santa and his reindeer fly across the top of the tower on a combo" width="860" height="1868" loading="lazy" decoding="async"></div></div>
-          <div class="dr-shot"><div class="brk brk--lng"><span class="b"></span><img class="art" src="../assets/img/leave-no-gaps/xmas-05-level-24.jpg" alt="Level 24: a red piece above a pink tower of wrapped gifts, Santa flying past in the distance" width="860" height="1868" loading="lazy" decoding="async"></div></div>
-          <div class="dr-shot"><div class="brk brk--lng"><span class="b"></span><img class="art" src="../assets/img/leave-no-gaps/xmas-06-endless.jpg" alt="Endless mode: a cyan piece falls toward a green tower of red-ribboned gifts, 13 in a row" width="860" height="1868" loading="lazy" decoding="async"></div></div>
-          <div class="dr-shot"><div class="brk brk--lng"><span class="b"></span><img class="art" src="../assets/img/leave-no-gaps/xmas-07-levels.jpg" alt="The level grid: levels 11 to 35 cleared with their best times, stars on the perfect ones, level 36 next" width="860" height="1868" loading="lazy" decoding="async"></div></div>
-          <div class="dr-shot"><div class="brk brk--lng"><span class="b"></span><img class="art" src="../assets/img/leave-no-gaps/xmas-08-level-complete.jpg" alt="Level 12 complete with no mistakes, a new best time and a best streak of 20" width="860" height="1868" loading="lazy" decoding="async"></div></div>
-          <div class="dr-shot"><div class="brk brk--lng"><span class="b"></span><img class="art" src="../assets/img/leave-no-gaps/xmas-09-level-73.jpg" alt="Level 73: a green piece falls toward a gold tower of gifts tied with red ribbon" width="860" height="1868" loading="lazy" decoding="async"></div></div>
-          <div class="dr-shot"><div class="brk brk--lng"><span class="b"></span><img class="art" src="../assets/img/leave-no-gaps/xmas-10-how-to-play.jpg" alt="How to play: swipe left or right to rotate, swipe up to flip, swipe down to drop faster, tap to mirror" width="860" height="1868" loading="lazy" decoding="async"></div></div>
+        <div class="shots shots--tall" id="lng-shots" tabindex="0" role="group" aria-label="Leave No Gaps screenshots, scroll sideways for more">
+          <div class="shot"><img src="../assets/img/leave-no-gaps/xmas-01-level-7.jpg" alt="Level 7: a cyan piece falls toward a green tower where every block is wrapped as a gift, snow falling behind it" width="860" height="1868" loading="lazy" decoding="async"></div>
+          <div class="shot"><img src="../assets/img/leave-no-gaps/xmas-02-title.jpg" alt="The title screen at Christmas: Continue at level 36, Endless, and the day's challenge, Minefield, free for everyone until 6 January" width="860" height="1868" loading="lazy" decoding="async"></div>
+          <div class="shot"><img src="../assets/img/leave-no-gaps/xmas-03-tower-blast.jpg" alt="Level 12 won: the gift-wrapped tower bursts into hundreds of cubes while the side lights glow" width="860" height="1868" loading="lazy" decoding="async"></div>
+          <div class="shot"><img src="../assets/img/leave-no-gaps/xmas-04-santa-combo.jpg" alt="Level 20: Santa and his reindeer fly across the top of the tower on a combo" width="860" height="1868" loading="lazy" decoding="async"></div>
+          <div class="shot"><img src="../assets/img/leave-no-gaps/xmas-05-level-24.jpg" alt="Level 24: a red piece above a pink tower of wrapped gifts, Santa flying past in the distance" width="860" height="1868" loading="lazy" decoding="async"></div>
+          <div class="shot"><img src="../assets/img/leave-no-gaps/xmas-06-endless.jpg" alt="Endless mode: a cyan piece falls toward a green tower of red-ribboned gifts, 13 in a row" width="860" height="1868" loading="lazy" decoding="async"></div>
+          <div class="shot"><img src="../assets/img/leave-no-gaps/xmas-07-levels.jpg" alt="The level grid: levels 11 to 35 cleared with their best times, stars on the perfect ones, level 36 next" width="860" height="1868" loading="lazy" decoding="async"></div>
+          <div class="shot"><img src="../assets/img/leave-no-gaps/xmas-08-level-complete.jpg" alt="Level 12 complete with no mistakes, a new best time and a best streak of 20" width="860" height="1868" loading="lazy" decoding="async"></div>
+          <div class="shot"><img src="../assets/img/leave-no-gaps/xmas-09-level-73.jpg" alt="Level 73: a green piece falls toward a gold tower of gifts tied with red ribbon" width="860" height="1868" loading="lazy" decoding="async"></div>
+          <div class="shot"><img src="../assets/img/leave-no-gaps/xmas-10-how-to-play.jpg" alt="How to play: swipe left or right to rotate, swipe up to flip, swipe down to drop faster, tap to mirror" width="860" height="1868" loading="lazy" decoding="async"></div>
         </div>
       </div>
     </section>
 
     <section class="section" aria-labelledby="lng-get-heading">
-      <div class="wrap prose">
-        <h2 id="lng-get-heading"><span class="ribbon ribbon--lng"><span class="ribbon-tail ribbon-tail--l"></span><span class="ribbon-tail ribbon-tail--r"></span><span class="ribbon-body">Get It</span></span></h2>
-        <p>Leave No Gaps is out now on the App Store for iPhone (iOS 17 or later). Free to play, with ads between some levels and one purchase to turn them off for good. A second purchase unlocks the daily challenges, and over Christmas they are free for everyone until January 6. No account to create, and your progress stays on your phone.</p>
-        <p style="margin-top:1.4rem">
-          <a class="btn btn-primary" href="https://apps.apple.com/ca/app/leave-no-gaps/id6829562361" target="_blank" rel="noopener noreferrer">Download on the App Store</a>
-        </p>
-        <p class="lng-links">
+      <div class="wrap">
+        <div class="band">
+          <div>
+            <span class="eyebrow">Free on iPhone</span>
+            <h2 id="lng-get-heading">Get It</h2>
+            <p>Leave No Gaps is out now on the App Store for iPhone (iOS 17 or later). Free to play, with ads between some levels and one purchase to turn them off for good. A second purchase unlocks the daily challenges, and over Christmas they are free for everyone until January 6. No account to create, and your progress stays on your phone.</p>
+          </div>
+          <a class="btn btn-primary btn-lg" href="https://apps.apple.com/ca/app/leave-no-gaps/id6829562361" target="_blank" rel="noopener noreferrer">Download on the App Store</a>
+        </div>
+        <p class="prose-links" style="margin-top:1.5rem">
           <a href="privacy.html">Leave No Gaps Privacy Policy</a>
           <a href="support.html">Leave No Gaps Support</a>
         </p>
@@ -183,36 +183,49 @@
   </main>
 
   <footer class="site-footer">
-    <div class="footer-inner">
+    <div class="wrap footer-grid">
       <div class="footer-brand">
-        <a href="../index.html" aria-label="Fhusster home"><img class="footer-emblem" src="../assets/img/emblem.png" alt="Fhusster emblem"></a>
-        <p class="footer-copy"><span>© 2026 Fhusster.</span><span>Independent game and app studio based in Ottawa, Canada.</span><span>Founded August 14, 2026.</span></p>
+        <a href="../index.html" aria-label="Fhusster home"><img class="footer-emblem" src="../assets/img/emblem.png" alt="Fhusster emblem" width="370" height="368" loading="lazy"></a>
+        <p>Independent game and app studio based in Ottawa, Canada.</p>
+        <a href="mailto:contact@fhusster.com">contact@fhusster.com</a>
       </div>
-      <button class="nav-toggle footer-toggle" aria-expanded="false" aria-controls="footer-nav" aria-label="Footer menu">
-        <span class="nav-toggle-bar"></span>
-        <span class="nav-toggle-bar"></span>
-        <span class="nav-toggle-bar"></span>
-      </button>
-      <nav id="footer-nav" class="footer-nav" aria-label="Footer">
+      <nav class="footer-col" aria-label="Games and apps">
+        <h2>Games &amp; apps</h2>
         <ul>
-          <li><a href="../index.html">Home</a></li>
-          <li><a href="../join.html">Join Us</a></li>
-          <li><a href="../about.html">About Us</a></li>
-          <li><a href="../games.html">Games</a></li>
-          <li><a href="../apps.html">Apps</a></li>
-          <li><a href="../news.html">News</a></li>
-          <li><a href="../contact.html">Contact</a></li>
-          <li><a href="../privacy.html">Privacy</a></li>
-          <li><a href="privacy.html">Leave No Gaps Privacy</a></li>
-          <li><a href="support.html">Leave No Gaps Support</a></li>
+          <li><a href="../leave-no-gaps/index.html">Leave No Gaps</a></li>
+          <li><a href="../dad-reflex/index.html">Dad Reflex</a></li>
+          <li><a href="../heavy-bag/index.html">Heavy Bag</a></li>
+          <li><a href="../manifestation-station/index.html">Manifestation Station</a></li>
         </ul>
       </nav>
+      <nav class="footer-col" aria-label="Studio">
+        <h2>Studio</h2>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../games.html">Games</a></li>
+          <li><a href="../apps.html">Apps</a></li>
+          <li><a href="../about.html">About Us</a></li>
+          <li><a href="../news.html">News</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Get in touch">
+        <h2>Get in touch</h2>
+        <ul>
+          <li><a href="../join.html">Join Us</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+          <li><a href="../index.html#tip">Support the studio</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="wrap footer-base">
+      <span>© 2026 Fhusster.</span>
+      <span>Founded August 14, 2026.</span>
     </div>
   </footer>
 </div>
 
 <script src="../assets/js/links.js?v=20261023a" defer></script>
-<script src="../assets/js/site.js?v=20261117b" defer></script>
-<script src="../assets/js/ornaments.js?v=20261028a" defer></script>
+<script src="../assets/js/app.js?v=20261221a" defer></script>
 </body>
 </html>
