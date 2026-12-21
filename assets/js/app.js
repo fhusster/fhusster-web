@@ -69,7 +69,7 @@
     }
 
     function update() {
-      var on = hovered || focused;
+      var on = hovered || focused || tapped;
       if (!anims) {
         if (on) build(); /* animations autoplay forward on creation */
         return;
@@ -80,10 +80,67 @@
       });
     }
 
-    logo.addEventListener("mouseenter", function () { hovered = true; update(); });
+    // A tap makes a phone fire a pretend mouseenter that then sticks until the
+    // next tap somewhere else; taps are handled on their own, below.
+    logo.addEventListener("mouseenter", function () { if (Date.now() - touchedAt < 1000) return; hovered = true; update(); });
     logo.addEventListener("mouseleave", function () { hovered = false; update(); });
-    logo.addEventListener("focusin", function () { focused = true; update(); });
+    logo.addEventListener("focusin", function () { if (Date.now() - touchedAt < 1000) return; focused = true; update(); });   // a tap focuses the link too
     logo.addEventListener("focusout", function () { focused = false; update(); });
+
+    /* Touch: there is no hover on a phone, so a tap plays the reveal. It
+       starts under the finger the moment it lands and never holds the link
+       back: the page change goes ahead at once, and the home page picks the
+       reveal up at the point it had reached (the tap's time rides along in
+       sessionStorage), holds the full name for a moment and tucks it away.
+       A tap on the logo while already on the home page plays it in place. */
+    var TAP_KEY = "fhusster_logo_tap";
+    var HOLD_MS = 2200;
+    var tapped = false;
+    var touchedAt = 0;
+    var holdTimer = 0;
+
+    function reveal(from) {
+      Array.prototype.forEach.call(logo.querySelectorAll(".hletter[data-src]"), function (img) {
+        img.src = img.getAttribute("data-src");
+        img.removeAttribute("data-src");
+      });
+      tapped = true;
+      update();
+      if (from > 0 && anims) anims.forEach(function (a) { a.currentTime = from; });
+      clearTimeout(holdTimer);
+      holdTimer = setTimeout(function () { tapped = false; update(); }, HOLD_MS);
+    }
+    function samePage() {
+      var here = location.pathname.replace(/index\.html$/, "");
+      var there = new URL(logo.href, location.href).pathname.replace(/index\.html$/, "");
+      return here === there;
+    }
+    logo.addEventListener("pointerdown", function (e) {
+      if (e.pointerType !== "touch") return;
+      touchedAt = Date.now();
+      reveal(0);
+    });
+    logo.addEventListener("click", function (e) {
+      if (Date.now() - touchedAt > 1500) return;                 // not a tap
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      if (samePage()) {
+        e.preventDefault();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        return;
+      }
+      try { sessionStorage.setItem(TAP_KEY, String(touchedAt)); } catch (err) {}
+    });
+    // Arriving on the home page from a logo tap: carry the reveal on.
+    (function () {
+      var at = 0;
+      try { at = +sessionStorage.getItem(TAP_KEY) || 0; sessionStorage.removeItem(TAP_KEY); } catch (err) {}
+      if (!at || !samePage()) return;
+      if (document.documentElement.classList.contains("intro-pending")) return;   // the intro spells it out itself
+      var elapsed = Date.now() - at;
+      if (elapsed < 0 || elapsed > 4000) return;
+      // Never land on a finished word: keep the last letters still arriving.
+      reveal(Math.min(elapsed, 500));
+    })();
   });
 })();
 
