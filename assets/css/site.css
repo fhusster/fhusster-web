@@ -783,9 +783,12 @@ html.tip-open{overflow:hidden}
    Showcase: a product video beside what it shows (Manifestation Station)
    ========================================================================== */
 .showcase{
-  display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:clamp(2rem,6vw,5rem);
-  padding:clamp(1.75rem,5vw,4rem) clamp(1.5rem,6vw,5rem);border-radius:32px;color:#fff;overflow:hidden;
-  background:radial-gradient(38rem 26rem at 82% 45%,rgba(255,210,122,.16),transparent 70%),linear-gradient(135deg,#1E0218 0%,#2A0A3A 45%,#082B5C 100%);
+  --pad-y:clamp(1.75rem,5vw,4rem);--pad-x:clamp(1.5rem,6vw,5rem);
+  display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:clamp(1.5rem,5vw,4rem);
+  padding:var(--pad-y) var(--pad-x);border-radius:32px;color:#fff;overflow:hidden;
+  /* The panel is the video's own night sky, colour for colour from top to bottom, and the video
+     runs the panel's whole height: the phone stands on the panel, with no frame of its own. */
+  background:linear-gradient(180deg,rgb(32,9,32) 0%,rgb(28,9,31) 15.6%,rgb(20,9,28) 36.5%,rgb(13,9,28) 57.3%,rgb(6,10,26) 78%,rgb(2,9,27) 100%);
 }
 .showcase h2{color:#fff}
 .showcase p{color:rgba(255,255,255,.8);font-size:clamp(1.05rem,1.4vw,1.2rem);line-height:1.6;max-width:30rem;margin-top:1rem}
@@ -797,8 +800,16 @@ html.tip-open{overflow:hidden}
 .showcase-list strong{color:#fff;font-weight:600}
 .showcase .showcase-more{margin-top:1.75rem;font-size:.98rem;color:rgba(255,255,255,.72)}
 .showcase-more a{color:#FFD27A;font-weight:600;text-decoration:underline;text-underline-offset:.2em}
-.showcase .media{width:min(18.5rem,64vw);border-radius:30px;box-shadow:0 30px 70px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.14)}
+.showcase .media{width:min(21rem,72vw);margin-block:calc(-1 * var(--pad-y));background:none}
+.showcase .media video{
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);
+  mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);
+}
 @media (max-width:860px){
   .showcase{grid-template-columns:minmax(0,1fr);justify-items:center;border-radius:24px}
+  /* Stacked: the words on the sky's top colour, the video the panel's full width beneath. */
+  .showcase{background:linear-gradient(180deg,rgb(32,9,32),rgb(32,9,32))}
+  .showcase .media{width:calc(100% + 2 * var(--pad-x));max-width:none;margin:0 calc(-1 * var(--pad-x)) calc(-1 * var(--pad-y))}
+  .showcase .media video{-webkit-mask-image:none;mask-image:none}
   .showcase-copy{justify-self:start}
 }
