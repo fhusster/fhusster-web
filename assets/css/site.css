@@ -311,6 +311,19 @@ a.btn[target="_blank"]:hover::after{transform:translate(2px,-2px)}
   -webkit-background-clip:text;background-clip:text;color:transparent;
   padding-bottom:.08em; /* keeps descenders inside the clipped paint box */
 }
+/* The home headline: its colour drifts slowly through all three lines, each line a beat behind
+   the one above. One period of the gradient is two box widths, so the loop has no seam. */
+@media (prefers-reduced-motion:no-preference){
+  .hero h1 span,.hero h1 .grad{
+    background:linear-gradient(95deg,var(--ink) 0%,var(--ink) 22%,var(--navy) 38%,var(--magenta) 52%,var(--navy) 66%,var(--ink) 82%,var(--ink) 100%) 0 0/200% 100%;
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    padding-bottom:.08em;
+    animation:hero-drift 14s linear infinite;
+  }
+  .hero h1 span:nth-child(2){animation-delay:-1.4s}
+  .hero h1 span:nth-child(3){animation-delay:-2.8s}
+}
+@keyframes hero-drift{from{background-position:200% 0}to{background-position:0% 0}}
 .hero .lede{margin-top:1.5rem}
 .hero .actions{margin-top:2rem}
 .hero-meta{display:flex;flex-wrap:wrap;gap:.5rem 1.75rem;margin-top:2.25rem;color:var(--ink-3);font-size:.9rem}
@@ -764,3 +777,26 @@ html.tip-open{overflow:hidden}
 .prose .eyebrow + h2{margin-top:.6rem}
 .tiles > li:has(> .card-soon){grid-column:1 / -1}
 .tiles .card-soon{min-height:0;padding:2rem 1.5rem}
+
+
+/* ==========================================================================
+   Showcase: a product video beside what it shows (Manifestation Station)
+   ========================================================================== */
+.showcase{
+  display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:clamp(2rem,6vw,5rem);
+  padding:clamp(1.75rem,5vw,4rem) clamp(1.5rem,6vw,5rem);border-radius:32px;color:#fff;overflow:hidden;
+  background:radial-gradient(38rem 26rem at 82% 45%,rgba(255,210,122,.16),transparent 70%),linear-gradient(135deg,#1E0218 0%,#2A0A3A 45%,#082B5C 100%);
+}
+.showcase h2{color:#fff}
+.showcase p{color:rgba(255,255,255,.8);font-size:clamp(1.05rem,1.4vw,1.2rem);line-height:1.6;max-width:30rem;margin-top:1rem}
+.showcase .eyebrow{color:#FFD27A}
+.showcase .eyebrow::before{background:#FFD27A}
+.showcase-list{list-style:none;padding:0;margin:1.75rem 0 0;display:grid;gap:.9rem;max-width:30rem}
+.showcase-list li{position:relative;padding-left:1.5rem;color:rgba(255,255,255,.72);line-height:1.5}
+.showcase-list li::before{content:"";position:absolute;left:0;top:.55em;width:.5rem;height:.5rem;border-radius:50%;background:#FFD27A}
+.showcase-list strong{color:#fff;font-weight:600}
+.showcase .media{width:min(18.5rem,64vw);border-radius:30px;box-shadow:0 30px 70px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.14)}
+@media (max-width:860px){
+  .showcase{grid-template-columns:minmax(0,1fr);justify-items:center;border-radius:24px}
+  .showcase-copy{justify-self:start}
+}
