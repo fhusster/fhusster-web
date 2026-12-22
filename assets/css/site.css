@@ -795,6 +795,8 @@ html.tip-open{overflow:hidden}
 .showcase-list li{position:relative;padding-left:1.5rem;color:rgba(255,255,255,.72);line-height:1.5}
 .showcase-list li::before{content:"";position:absolute;left:0;top:.55em;width:.5rem;height:.5rem;border-radius:50%;background:#FFD27A}
 .showcase-list strong{color:#fff;font-weight:600}
+.showcase .showcase-more{margin-top:1.75rem;font-size:.98rem;color:rgba(255,255,255,.72)}
+.showcase-more a{color:#FFD27A;font-weight:600;text-decoration:underline;text-underline-offset:.2em}
 .showcase .media{width:min(18.5rem,64vw);border-radius:30px;box-shadow:0 30px 70px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.14)}
 @media (max-width:860px){
   .showcase{grid-template-columns:minmax(0,1fr);justify-items:center;border-radius:24px}
